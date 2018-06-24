@@ -9,7 +9,7 @@ When a query is made using nem-data the relevant data files are automatically do
 
 ## The Graphical User Interface
 ### Setting up
-After downloading the graphical user interface the first thing to do is create two new folders one for nem-data to build the data cache in and one where you like the outputs from nem-data saved. When you open the interface provide the paths of these folders in the space provided, see Figure 1.
+After downloading the graphical user interface the first thing to do is create two new folders one for nem-data to build the data cache in and one where you like the outputs from nem-data saved. When you open the interface provide the paths of these folders in the space provided, see  Figure 1.
 ### Making a query
 Making a query is simple: 
 1. Name the query
@@ -17,6 +17,8 @@ Making a query is simple:
 3. Select the table you would like to request information from. Note as you select different tables the column names of the table are displayed to the left, this lets you explore what information is contained within in each table and you can find the data you need.
 4. Select the columns you would like included in your result. Choosing less columns limits the information returned but reduces files sizes and speeds up processing.
 5. Add filters. nem-data also includes a basic filtering capability, as you select columns the option to filter some columns will also appear. Filter using a column buy typing the filter value into the entry box immediately below the filter label, then press enter to add this value to the filter options and then finally select the filter options you would like applied.  
+6. When your happy with you query press the run queries button.
 
+Multiple queries can be added and these will be executed sequentially down the page.  
 
  
