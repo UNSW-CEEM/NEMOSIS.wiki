@@ -9,7 +9,7 @@ When a query is made using nem-data the relevant data files are automatically do
 
 ## The Graphical User Interface
 ### Setting up
-After downloading the graphical user interface the first thing to do is create two new folders one for nem-data to build the data cache in and one where you like the outputs from nem-data saved. When you open the interface provide the paths of these folders in the space provided, see Figure 1.
+After downloading the graphical user interface the first thing to do is create two new folders one for nem-data to build the data cache in and one where you like the outputs from nem-data saved. When you open the interface provide the paths of these folders in the space provided, see Figure 1
 ### Making a query
 Making a query is simple: 
 1. Name the query
