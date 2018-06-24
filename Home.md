@@ -16,7 +16,7 @@ Making a query is simple:
 2. Provide a start time and an end time. nem-data filters results so that only data relevant to the dispatch of the NEM between the start and end time is returned. Note the start time is inclusive and the end time is exclusive.
 3. Select the table you would like to request information from. Note as you select different tables the column names of the table are displayed to the left, this lets you explore what information is contained within in each table and you can find the data you need.
 4. Select the columns you would like included in your result. Choosing less columns limits the information returned but reduces files sizes and speeds up processing.
-5. Add filters. nem-data also includes a basic filtering capability, as you select columns a the option to filter some columns will also appear. Filter a column   
+5. Add filters. nem-data also includes a basic filtering capability, as you select columns the option to filter some columns will also appear. Filter using a column buy typing the filter value into the entry box immediately below the filter label, then press enter to add this value to the filter options and then finally select the filter options you would like applied.  
 
 
  
