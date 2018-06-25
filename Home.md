@@ -21,4 +21,7 @@ Making a query is simple:
 
 Multiple queries can be added and these will be executed sequentially down the page.  
 
+### Merging query results
+Two previous queries can be merged to create a new data set i.e if you wanted to investigate generator behaviour according to fuel type the you might want to merge the DISPATCHLOAD table with the MASTER_REGISTRATION_LIST table 
+
  
