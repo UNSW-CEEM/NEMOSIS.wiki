@@ -16,3 +16,12 @@ This table reports the results of the central dispatch process by 5 min interval
 
 ### Regional Dispatch Summary (DISPATCHREGIONSUM)
 This table reports the results of the central dispatch process by 5 min interval and by market region. It contains the following columns: SETTLEMENTDATE, REGIONID, DISPATCHINTERVAL, INTERVENTION, TOTALDEMAND, AVAILABLEGENERATION, AVAILABLELOAD, DEMANDFORECAST, DISPATCHABLEGENERATION, DISPATCHABLELOAD, NETINTERCHANGE, EXCESSGENERATION, LOWER5MINLOCALDISPATCH, LOWER60SECLOCALDISPATCH, LOWER6SECLOCALDISPATCH, RAISE5MINLOCALDISPATCH, RAISE60SECLOCALDISPATCH, RAISE6SECLOCALDISPATCH, LOWERREGLOCALDISPATCH,RAISEREGLOCALDISPATCH, INITIALSUPPLY, CLEAREDSUPPLY, TOTALINTERMITTENTGENERATION, DEMAND_AND_NONSCHEDGEN, UIGF, SEMISCHEDULE_CLEAREDMW, SEMISCHEDULE_COMPLIANCEMW.
+
+### Regional Dispatch Price (DISPATCHPRICE)
+This table reports the price of various market services by 5 min interval and by market region. It contains the following columns: SETTLEMENTDATE, REGIONID, INTERVENTION, RRP, RAISE6SECRRP, RAISE60SECRRP, RAISE5MINRRP, RAISEREGRRP, LOWER6SECRRP, LOWER60SECRRP, LOWERREGRRP, PRICE_STATUS.
+
+### Dispatch Unit Scada (DISPATCH_UNIT_SCADA)
+This table reports the scada values of scheduled, semi-scheduled and non-scheduled (where available) units where available. It contains the following columns: SETTLEMENTDATE, DUID, SCADAVALUE.
+
+### Dispatch Constraints (DISPATCHCONSTRAINT)
+This table reports generic constraints imposed on the dispatch process by 5 min interval, to the best of the authors knowledge it is the definitive information on which constraints were used in each dispatch interval. The definition of the constraints set out in this table can be found in the tables GENCONDATA, SPDREGIONCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and SPDINTERCONNECTORCONSTRAINT. The mapping between tables is from 
