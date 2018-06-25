@@ -12,4 +12,4 @@ The data contained in each table is briefly summarised by referring to columns t
 Often the columns in these tables are a subset MMSDM tables columns, the full set can be accessed using lower level nem_data functions.
 
 ### Generator and Load Dispatch (DISPATCHLOAD)
-This table reports the results of the central dispatch process by 5 min interval and by dispatch unit. It reports with respect to the following variables: SETTLEMENTDATE, DUID, INTERVENTION, DISPATCHMODE, AGCSTATUS, INITIALMW, TOTALCLEARED, RAMPDOWNRATE, RAMPUPRATE, LOWER5MIN, LOWER60SEC, LOWER6SEC, RAISE5MIN, RAISE60SEC, RAISE6SEC, LOWERREG, RAISEREG, SEMIDISPATCHCAP, AVAILABILITY.
+This table reports the results of the central dispatch process by 5 min interval and by dispatch unit. It contains the following columns: SETTLEMENTDATE, DUID, INTERVENTION, DISPATCHMODE, AGCSTATUS, INITIALMW, TOTALCLEARED, RAMPDOWNRATE, RAMPUPRATE, LOWER5MIN, LOWER60SEC, LOWER6SEC, RAISE5MIN, RAISE60SEC, RAISE6SEC, LOWERREG, RAISEREG, SEMIDISPATCHCAP, AVAILABILITY.
