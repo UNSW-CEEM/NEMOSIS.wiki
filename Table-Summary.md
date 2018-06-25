@@ -52,7 +52,7 @@ Columns: SETTLEMENTDATE, DUID, BIDTYPE, OFFERDATE, VERSIONNO, PRICEBAND1, PRICEB
 ### Tables by Effective Date and Version Number
  
 #### Regional Constraints (SPDREGIONCONSTRAINT)
-This table define the regional constraints that could potential be applied to dispatch interval.
+This table defines the regional constraints that could potential be applied to a dispatch interval. Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT
 
 Columns:
 
