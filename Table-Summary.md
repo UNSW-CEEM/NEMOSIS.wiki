@@ -49,10 +49,11 @@ This table set out the price bids used in the central dispatch process. The reco
 
 Columns: SETTLEMENTDATE, DUID, BIDTYPE, OFFERDATE, VERSIONNO, PRICEBAND1, PRICEBAND2, PRICEBAND3,  PRICEBAND4,  PRICEBAND5,  PRICEBAND6,  PRICEBAND7,  PRICEBAND8, PRICEBAND9,  PRICEBAND10, T1, T2, T3, T4
 
-### Tables by Effective Date and Version Number
+### Tables by Effective Date
  
 #### Regional Constraints (SPDREGIONCONSTRAINT)
-This table defines the regional constraints that could potential be applied to a dispatch interval. Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT
+This table defines the regional constraints that could potential be applied to a dispatch interval. Filtering by date occurs on the EFFECTIVEDATE column
+Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT. 
 
 Columns:
 
