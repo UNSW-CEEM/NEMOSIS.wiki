@@ -40,8 +40,14 @@ This table reports generic constraints imposed on the dispatch process by 5 min 
 Columns: SETTLEMENTDATE, RUNNO, CONSTRAINTID, INTERVENTION, RHS, MARGINALVALUE, VIOLATIONDEGREE, LASTCHANGED, GENCONID_EFFECTIVEDATE, GENCONID_VERSIONNO, LHS, DISPATCHINTERVAL
 
 #### Capacity Bids (BIDPEROFFER_D)
+This table set out the capacity bids used in the central dispatch process. The records are by 5 min interval, by dispatch unit ID and by bid type. It also contains import constraining variables that generators submit along side there bids. 
+
+Columns: DUID, BANDAVAIL1, BANDAVAIL2, BANDAVAIL3, BANDAVAIL4, BANDAVAIL5,BANDAVAIL6, BANDAVAIL7, BANDAVAIL8, BANDAVAIL9, BANDAVAIL10, MAXAVAIL, RAMPUPRATE, RAMPDOWNRATE, BIDTYPE, SETTLEMENTDATE, ENABLEMENTMIN, ENABLEMENTMAX, LOWBREAKPOINT, HIGHBREAKPOINT, INTERVAL_DATETIME.
 
 #### Price Bids (BIDPERDAY_D)
+This table set out the price bids used in the central dispatch process. The records are by day, but apply to all dispatch intervals on that date.
+
+Columns: SETTLEMENTDATE, DUID, BIDTYPE, OFFERDATE, VERSIONNO, PRICEBAND1, PRICEBAND2, PRICEBAND3,  PRICEBAND4,  PRICEBAND5,  PRICEBAND6,  PRICEBAND7,  PRICEBAND8, PRICEBAND9,  PRICEBAND10, T1, T2, T3, T4
 
 ### Tables by Effective Date and Version Number
  
