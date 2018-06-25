@@ -12,7 +12,7 @@ The data contained in each table is briefly summarised by referring to columns t
 Often the columns in these tables are a subset of the MMSDM table's columns, the full set can be accessed using lower level nem_data functions.
 
 ### Tables by Settlement Date
-The following tables all contain the column SETTLEMENTDATE in general this 
+The following tables all contain the column SETTLEMENTDATE in the context of these tables this column defines the particular 5 min dispatch interval that a data record applies to, therefore when nem-data queries these tables only records when the SETTLEMENDATE timestamp is between the start (inclusive) and end time (exclusive) will be returned. THE EXCEPTION!!! Some tables do contain this column but do not conform to this generalisation. The table BIDPERDAY_D sets out the price bids for each generator, however there is only one record per day, rather than per 5 min interval, in this case nem-data will return all the bids that apply to the intervals between the start and end time rather filtering based on the actual values in the SETTLEMENTDATE column.
 
 #### Generator and Load Dispatch (DISPATCHLOAD)
 This table reports the results of the central dispatch process by 5 min interval and by dispatch unit. 
@@ -39,7 +39,15 @@ This table reports generic constraints imposed on the dispatch process by 5 min 
 
 Columns: SETTLEMENTDATE, RUNNO, CONSTRAINTID, INTERVENTION, RHS, MARGINALVALUE, VIOLATIONDEGREE, LASTCHANGED, GENCONID_EFFECTIVEDATE, GENCONID_VERSIONNO, LHS, DISPATCHINTERVAL
 
-### Regional Constraints (SPDREGIONCONSTRAINT)
-This table define the regional constraints that could potential be applied to dispatch interval. 
+#### Capacity Bids (BIDPEROFFER_D)
+
+#### Price Bids (BIDPERDAY_D)
+
+### Tables by Effective Date and Version Number
+ 
+#### Regional Constraints (SPDREGIONCONSTRAINT)
+This table define the regional constraints that could potential be applied to dispatch interval.
+
+Columns:
 
 
