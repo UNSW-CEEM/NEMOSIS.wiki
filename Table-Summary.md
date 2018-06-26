@@ -73,10 +73,33 @@ Columns: INTERCONNECTORID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANG
 #### Generic Constraints (GENCONDATA)
 This table defines general information about constraints applied to the central dispatch process. It maps to SPDREGIONCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINTS and SPDINTERCONNECTORCONSTRAINT with the columns GECONID, EFFECTIVEDATE and VERSIONNO. Note the RHS values given in this table may not always be the ones used in dispatch, some RHS values are dynamically determined, for actual RHS values used in dispatch see the table DISPATCHCONSTRAINT.
 
-Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, CONSTRAINTTYPE, CONSTRAINTVALUE, DESCRIPTION,GENERICCONSTRAINTWEIGHT, LASTCHANGED, DISPATCH, PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
+Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, CONSTRAINTTYPE, CONSTRAINTVALUE, DESCRIPTION, GENERICCONSTRAINTWEIGHT, LASTCHANGED, DISPATCH, PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
 
 ## Causer Pays Data
-#### Four Second FCAS Data (FCAS)
+#### Four Second FCAS Data (FCAS_4_SECOND)
+This table is used in the determination of recovery payments for regulation services, more information is available from AEMO [here](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data). This data maps to Elements_FCAS table by ELEMENTNUMBER column and the Variables_FCAS by VARAIBLENUMBER column. Note nem-data complies this table from current and historical data published by AEMO, however there is a 13 month gap in data availability between the current and historical data sets and this may result in nem-data failing to compile data from this table. If your local data cache is regularly update with AEMO's current data set then this would allow you to close the availability over a 13 month period.
+
+Columns: TIMESTAMP, ELEMENTNUMBER, VARIABLENUMBER, VALUE, VALUEQUALITY
+
+# Static Tables 
+While these tables may be periodically updated by AEMO, they do not contain a time based column and hence will not be filtered by any start and end time supplied. If you require the most up to date tables from AEMO delete or rename the corresponding tables from your local data cache and nem-data will download the most recent versions. Note the names provided in parenthesis below are nem-data names not AEMO names.
+
+#### FCAS Elements (ELEMENTS_FCAS_4_SECOND)
+This table defines the element numbers used in the 4 second FCAS data. Note it appears AEMO has deleted the market names from this data set and no publicly available mapping of element numbers to market names appears to exist. More information is available from AEMO [here] (https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data)
+
+Columns: ELEMENTNUMBER, ELEMENTNAME, ELEMENTTYPE, NAME.
+
+#### FCAS VARIABLES (VARIABLES_FCAS_4_SECOND)
+This table defines the variable numbers used in the 4 second FCAS data. More information is available from AEMO [here](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data) 
+
+Columns: VARIABLENUMBER, VARIABLETYPE.
+
+#### Registration Master List (MASTER_REGISTRATION_LIST)
+This table provides registration data for generators and loads in the NEM. It is derived from excel sheet provide by AEMO [here](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Note nem-data uses the Generators and Scheduled Loads tab, but drops duplicate entries for the same DUID values, this removes unit level information such as capacity, but enables the data set to more easily combined with other data sets.
+ 
+Columns: Participant, Station Name ,Region ,Dispatch Type, Category, Classification, Fuel Source - Primary, Fuel Source - Descriptor, Technology Type - Primary, Technology Type - Descriptor , Aggregation, DUID.
+
+
 
 
 
