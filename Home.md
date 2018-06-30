@@ -14,8 +14,8 @@ After downloading the graphical user interface the first thing to do is create t
 Making a query is simple: 
 1. Name the query
 2. Provide a start time and an end time. nem-data filters results so that only data relevant to the dispatch of the NEM between the start and end time is returned. Note the start time is inclusive and the end time is exclusive.
-3. Select the table you would like to request information from. Note as you select different tables the column names of the table are displayed to the right, this lets you explore what information is contained within in each table and you can find the data you need.
-4. Select the columns you would like included in your results. Choosing less columns limits the information returned but reduces files sizes and speeds up processing.
+3. Select the table you would like to request information from. As you select different tables the column names of the table are displayed to the right, this lets you explore what information is contained within in each table.
+4. Select the columns you would like included in your results. Choosing less columns limits the information returned but reduces files sizes and speeds up processing. You should at least select the primary key columns for each table. 
 5. Add filters. nem-data also includes a basic filtering capability, as you select columns the option to filter some columns will also appear. Filter using a column by typing the filter value into the entry box immediately below the filter label, then press enter to add this value to the filter options and then finally select the filter options you would like applied. If no options are selected for a filter then it is not applied.
 6. When your happy with you query press the run queries button.
 
