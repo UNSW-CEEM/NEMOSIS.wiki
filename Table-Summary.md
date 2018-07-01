@@ -81,6 +81,9 @@ This table is used in the determination of recovery payments for regulation serv
 
 Columns: TIMESTAMP, ELEMENTNUMBER, VARIABLENUMBER, VALUE, VALUEQUALITY
 
+## Custom Tables
+nem-data is an open source project and this means new tables can be added by anyone, these could be additional AEMO data sets, data sets from other sources or custom tables that represent a new synthesis of data from publicly available sources. This space is available for describing custom tables
+
 # Static Tables 
 While these tables may be periodically updated by AEMO, they do not contain a time based column and hence will not be filtered by any start and end time supplied. If you require the most up to date tables from AEMO delete or rename the corresponding tables from your local data cache and nem-data will download the most recent versions. Note the names provided in parenthesis below are nem-data names not AEMO names.
 
@@ -98,6 +101,7 @@ Columns: VARIABLENUMBER, VARIABLETYPE.
 This table provides registration data for generators and loads in the NEM. It is derived from excel sheet provide by AEMO [here](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Note nem-data uses the Generators and Scheduled Loads tab, but drops duplicate entries for the same DUID values, this removes unit level information such as capacity, but enables the data set to more easily combined with other data sets.
  
 Columns: Participant, Station Name ,Region ,Dispatch Type, Category, Classification, Fuel Source - Primary, Fuel Source - Descriptor, Technology Type - Primary, Technology Type - Descriptor , Aggregation, DUID.
+
 
 
 
