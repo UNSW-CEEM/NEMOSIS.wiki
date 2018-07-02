@@ -42,12 +42,12 @@ Columns: SETTLEMENTDATE, RUNNO, CONSTRAINTID, INTERVENTION, RHS, MARGINALVALUE, 
 #### Capacity Bids (BIDPEROFFER_D)
 This table set out the capacity bids used in the central dispatch process. The records are by 5 min interval, by dispatch unit ID and by bid type. It also contains import constraining variables that generators submit along side there bids. 
 
-Columns: DUID, [BANDAVAIL1, BANDAVAIL2, BANDAVAIL3, BANDAVAIL4, BANDAVAIL5,BANDAVAIL6, BANDAVAIL7, BANDAVAIL8, BANDAVAIL9, BANDAVAIL10](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bandavail1-to-bandavail10), MAXAVAIL, RAMPUPRATE, RAMPDOWNRATE, BIDTYPE, SETTLEMENTDATE, ENABLEMENTMIN, ENABLEMENTMAX, LOWBREAKPOINT, HIGHBREAKPOINT, INTERVAL_DATETIME.
+Columns: DUID, [BANDAVAIL1, BANDAVAIL2, BANDAVAIL3, BANDAVAIL4, BANDAVAIL5,BANDAVAIL6, BANDAVAIL7, BANDAVAIL8, BANDAVAIL9, BANDAVAIL10](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bandavail1-to-bandavail10), MAXAVAIL, RAMPUPRATE, RAMPDOWNRATE, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), SETTLEMENTDATE, ENABLEMENTMIN, ENABLEMENTMAX, LOWBREAKPOINT, HIGHBREAKPOINT, INTERVAL_DATETIME.
 
 #### Price Bids (BIDPERDAY_D)
 This table set out the price bids used in the central dispatch process. The records are by day, but apply to all dispatch intervals on that date.
 
-Columns: SETTLEMENTDATE, DUID, BIDTYPE, OFFERDATE, VERSIONNO, PRICEBAND1, PRICEBAND2, PRICEBAND3,  PRICEBAND4,  PRICEBAND5,  PRICEBAND6,  PRICEBAND7,  PRICEBAND8, PRICEBAND9,  PRICEBAND10, T1, T2, T3, T4
+Columns: SETTLEMENTDATE, DUID, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), OFFERDATE, VERSIONNO, PRICEBAND1, PRICEBAND2, PRICEBAND3,  PRICEBAND4,  PRICEBAND5,  PRICEBAND6,  PRICEBAND7,  PRICEBAND8, PRICEBAND9,  PRICEBAND10, T1, T2, T3, T4
 
 ### Tables by Effective Date
 The filtering by date for these tables occurs on the EFFECTIVEDATE column. The most recent effective dates applicable are returned, however if an effective date is between the start and end time, then multiple effective dates may be returned.
@@ -56,13 +56,13 @@ The filtering by date for these tables occurs on the EFFECTIVEDATE column. The m
 This table defines constraint matrix coefficients for regions, the absence of factor implies a zero coefficient,
 Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT.
 
-Columns: REGIONID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANGED, BIDTYPE.
+Columns: REGIONID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANGED, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype).
 
 #### Connection point constraints (SPDCONNECTIONPOINTCONSTRAINT)
 This table defines constraint matrix coefficients for connection points, the absence of factor implies a zero coefficient.
 Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT.
 
-Columns: CONNECTIONPOINTID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, BIDTYPE, LASTCHANGED.
+Columns: CONNECTIONPOINTID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), LASTCHANGED.
 
 #### Interconnector constraints  (SPDINTERCONNECTORCONSTRAINT)
 This table defines constraint matrix coefficients for interconnectors, the absence of factor implies a zero coefficient.
