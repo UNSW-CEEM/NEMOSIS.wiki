@@ -22,7 +22,7 @@ The total energy load bid as available [(MMSDM Report)][refs]. Units in MW.
 The capacity bids for the price quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in MW.
 
 ### BIDTYPE
-The market to which a particular bid applies, either the energy market or one of the 8 FCAS markets. Also used in constraint data sets to specify which market a constraint applies to. 
+The market to which a particular bid applies, either the energy market or one of the 8 FCAS markets. Also used in constraint data sets to specify which market a factor in a constraint applies to. 
 
 ### Category
 ### Classification
