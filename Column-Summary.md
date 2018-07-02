@@ -58,7 +58,11 @@ Total of target scheduled generation (think this includes semi-scheduled), impor
 Used as a flag to indicate if a constraint is used for dispatch runs of NEMDE, 0 if not used, 1 if used [(MMSDM Report)][refs]. 
 
 ### Dispatch Type
+Denotes if a dispatch unit is generator or load. Possible values: 'Generator' or 'Load'. 
+
 ### DISPATCHABLEGENERATION
+The total dispatched generation for a region. Units in MW.
+
 ### DISPATCHABLELOAD
 ### DISPATCHINTERVAL
 ### DISPATCHINTERVAL
