@@ -73,7 +73,7 @@ Columns: INTERCONNECTORID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANG
 #### Generic Constraints (GENCONDATA)
 This table defines general information about constraints applied to the central dispatch process. It maps to SPDREGIONCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINTS and SPDINTERCONNECTORCONSTRAINT with the columns GECONID, EFFECTIVEDATE and VERSIONNO. Note the RHS values given in this table may not always be the ones used in dispatch, some RHS values are dynamically determined, for actual RHS values used in dispatch see the table DISPATCHCONSTRAINT.
 
-Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, [CONSTRAINTTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constrainttype), [CONSTRAINTVALUE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constraintvalue), DESCRIPTION, GENERICCONSTRAINTWEIGHT, LASTCHANGED, DISPATCH, PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
+Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, [CONSTRAINTTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constrainttype), [CONSTRAINTVALUE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constraintvalue), [DESCRIPTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#description), GENERICCONSTRAINTWEIGHT, LASTCHANGED, [DISPATCH](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#dispatch), PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
 
 ## Causer Pays Data
 #### Four Second FCAS Data (FCAS_4_SECOND)
