@@ -198,13 +198,14 @@ Columns used in custom data sets available as tables in nem-data.
 # References
 [refs]: https://github.com/nick-gorman/nem-data/wiki/Column-Summary#references
 
-MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/
-FCAS Model in NEMDE:
+#### MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/
+#### FCAS Model in NEMDE:
 https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Dispatch/Policy_and_Process/2017/FCAS-Model-in-NEMDE.pdf
-Fast Start Inflexibility Profile – Process Description: https://aemo.com.au/Datasource/Archives/Archive1081
-Guide to Ancillary Services in the National Electricity Market:
+#### Fast Start Inflexibility Profile – Process Description: 
+https://aemo.com.au/Datasource/Archives/Archive1081
+#### Guide to Ancillary Services in the National Electricity Market:
 http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-reliability/Ancillary-services
-Constraint Formulation Guidelines:
+#### Constraint Formulation Guidelines:
 http://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Congestion-Information/2016/Constraint_Formulation_Guidelines_v10_1.pdf
 
 
