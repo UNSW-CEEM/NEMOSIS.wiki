@@ -13,7 +13,11 @@ The status of a dispatch unit's automatic governor control, a value of 1 is on, 
 The maximum capacity that could have been supplied by a dispatch unit during a dispatch interval [(MMSDM Report)][refs]. Units in MW. Documentation on how this number is determined could not found, but it does appear to be a dynamic value e.g. wind and PV availability varies with respect to time.  
 
 ### AVAILABLEGENERATION
+The total energy generation bid as available [(MMSDM Report)][refs]. Units in MW.
+
 ### AVAILABLELOAD
+
+
 ### BANDAVAIL1
 ### BANDAVAIL10
 ### BANDAVAIL2
