@@ -31,7 +31,7 @@ The category of a dispatch unit denotes whether a dispatch unit is a market of n
 The classification of a generator denotes schedule type, possible values are 'Scheduled', 'Non-Scheduled' or 'Semi-Scheduled.
 
 ### CLEAREDSUPPLY
-The total target generation and imports for a region at the end of a dispatch interval [(MMSDM Report)][refs]. Unclear if 'imports' includes exports as a negative in the sum or if exports are ignored.
+The total target generation (scheduled and semi-scheduled) and imports (probably with exports included as a negative) for a region at the end of a dispatch interval [(MMSDM Report)][refs].
 
 ### CONNECTIONPOINTID
 Unique identifier for applying constraint factors, each connection point maps to a dispatch unit, it is unclear if this is a one to one mapping or a one to many mapping. The mapping is set out in the 'DUDETAILSUMMARY' table.
@@ -115,28 +115,77 @@ The column name for the VERSIONNO values in the 'DISPATCHCONSTRAINT' table. The 
 The weighting factor for generic constraint penalties [(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the GENERICCONSTRAINTWEIGHT multiplied by the MARKET PRICE CAP multiplied by the VIOLATION DEGREE [(Constraint Formulation Guidelines)][refs].
 
 ### HIGHBREAKPOINT
+The energy dispatch point at which the upper slop of the FCAS trapezium begins to curtail the maximum dispatch of the corresponding FCAS service. Units in MW.
+
 ### INITIALMW
+The actual output (or consumption for loads) of a dispatch unit at the beginning of a 5 min dispatch interval. 
+
 ### INITIALSUPPLY
+The total output from scheduled and semi-scheduled generators and imports (probably including exports as a negative) at the start of a 5 min dispatch interval [(MMSDM Report)][refs].
+
 ### INTERCONNECTORID
+The unique identifier for an interconnector in the NEM [(MMSDM Report)][refs].
+
 ### INTERVAL_DATETIME
+The 5 min dispatch interval that a capacity bid will apply to [(MMSDM Report)][refs]. It is unclear why this column name is used instead of 'SETTELMENTDATE' which is used to record the dispatch interval in most other tables.
+
 ### INTERVENTION
+Flags if there was manual market intervention by AEMO in this dispatch interval. A value of 1 is used for intervention records and 0 for non-intervention records [(MMSDM Report)][refs]. 
+
 ### LASTCHANGED
+The date time when this record was last changed [(MMSDM Report)][refs].
+
 ### LHS
+The actual sum of the left hand side of a dispatch constraint for a corresponding dispatch interval [(MMSDM Report)][refs].
+
 ### LIMITTYPE
+"The limit type of the constraint e.g. Transient Stability, Voltage Stability" [(MMSDM Report)][refs].
+
 ### LOWBREAKPOINT
+The energy dispatch point at which the lower slop of the FCAS trapezium begins to curtail the maximum dispatch of the corresponding FCAS service. Units in MW.
+
 ### LOWER5MIN
+The volume of the LOWER5MIN FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### LOWER5MINLOCALDISPATCH
+The volume of the LOWER5MIN FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
+### LOWER5MINRRP
+The price at the regional reference node for the LOWER5MIN FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### LOWER60SEC
+The volume of the LOWER60SEC FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### LOWER60SECLOCALDISPATCH
+The volume of the LOWER60SEC FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### LOWER60SECRRP
+The price at the regional reference node for the LOWER60SEC FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### LOWER6SEC
+The volume of the LOWER6SECFCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### LOWER6SECLOCALDISPATCH
+The volume of the LOWER6SEC FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### LOWER6SECRRP
+The price at the regional reference node for the LOWER6SEC FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### LOWERREG
+The volume of the LOWERREG FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### LOWERREGLOCALDISPATCH
+The volume of the LOWERREG FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### LOWERREGRRP
+The price at the regional reference node for the LOWERREG FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### MARGINALVALUE
+"$ Value of binding constraint" [(MMSDM Report)][refs]. Consider using this value with caution, unclear if AEMO uses the same pricing methodology for constraints as 'marginal load'.  
+
 ### MAXAVAIL
+
+
 ### MTPASA
 ### NAME
 ### NETINTERCHANGE
