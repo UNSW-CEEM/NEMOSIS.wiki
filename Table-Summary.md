@@ -22,7 +22,7 @@ Columns: SETTLEMENTDATE, DUID, INTERVENTION, DISPATCHMODE, [AGCSTATUS](https://g
 #### Regional Dispatch Summary (DISPATCHREGIONSUM)
 This table reports the results of the central dispatch process by 5 min interval and by market region.
  
-Columns: SETTLEMENTDATE, REGIONID, DISPATCHINTERVAL, INTERVENTION, TOTALDEMAND, [AVAILABLEGENERATION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#availablegeneration), [AVAILABLELOAD](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#availableload), DEMANDFORECAST, DISPATCHABLEGENERATION, DISPATCHABLELOAD, NETINTERCHANGE, EXCESSGENERATION, LOWER5MINLOCALDISPATCH, LOWER60SECLOCALDISPATCH, LOWER6SECLOCALDISPATCH, RAISE5MINLOCALDISPATCH, RAISE60SECLOCALDISPATCH, RAISE6SECLOCALDISPATCH, LOWERREGLOCALDISPATCH,RAISEREGLOCALDISPATCH, INITIALSUPPLY, CLEAREDSUPPLY, TOTALINTERMITTENTGENERATION, DEMAND_AND_NONSCHEDGEN, UIGF, SEMISCHEDULE_CLEAREDMW, SEMISCHEDULE_COMPLIANCEMW.
+Columns: SETTLEMENTDATE, REGIONID, DISPATCHINTERVAL, INTERVENTION, TOTALDEMAND, [AVAILABLEGENERATION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#availablegeneration), [AVAILABLELOAD](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#availableload), [DEMANDFORECAST](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#demandforecast), DISPATCHABLEGENERATION, DISPATCHABLELOAD, NETINTERCHANGE, EXCESSGENERATION, LOWER5MINLOCALDISPATCH, LOWER60SECLOCALDISPATCH, LOWER6SECLOCALDISPATCH, RAISE5MINLOCALDISPATCH, RAISE60SECLOCALDISPATCH, RAISE6SECLOCALDISPATCH, LOWERREGLOCALDISPATCH,RAISEREGLOCALDISPATCH, INITIALSUPPLY, CLEAREDSUPPLY, TOTALINTERMITTENTGENERATION, [DEMAND_AND_NONSCHEDGEN](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#demand_and_nonschedgen), UIGF, SEMISCHEDULE_CLEAREDMW, SEMISCHEDULE_COMPLIANCEMW.
 
 #### Regional Dispatch Price (DISPATCHPRICE)
 This table reports the price of various market services by 5 min interval and by market region. 
@@ -37,7 +37,7 @@ Columns: SETTLEMENTDATE, DUID, SCADAVALUE.
 #### Dispatch Constraints (DISPATCHCONSTRAINT)
 This table reports generic constraints imposed on the dispatch process by 5 min interval, to the best of the authors knowledge it is the definitive information on which constraints were used in each dispatch interval. The definition of the constraints set out in this table can be found in the tables GENCONDATA, SPDREGIONCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and SPDINTERCONNECTORCONSTRAINT. The mapping between tables is from CONSTRAINTID, GENCONID_EFFECTIVEDATE and GENCONID_VERSIONNO to GECONID, EFFECTIVEDATE and VERSIONNO. 
 
-Columns: SETTLEMENTDATE, RUNNO, CONSTRAINTID, INTERVENTION, RHS, MARGINALVALUE, VIOLATIONDEGREE, LASTCHANGED, GENCONID_EFFECTIVEDATE, GENCONID_VERSIONNO, LHS, DISPATCHINTERVAL
+Columns: SETTLEMENTDATE, RUNNO, [CONSTRAINTID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constraintid), INTERVENTION, RHS, MARGINALVALUE, VIOLATIONDEGREE, LASTCHANGED, GENCONID_EFFECTIVEDATE, GENCONID_VERSIONNO, LHS, DISPATCHINTERVAL
 
 #### Capacity Bids (BIDPEROFFER_D)
 This table set out the capacity bids used in the central dispatch process. The records are by 5 min interval, by dispatch unit ID and by bid type. It also contains import constraining variables that generators submit along side there bids. 
@@ -73,7 +73,7 @@ Columns: INTERCONNECTORID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANG
 #### Generic Constraints (GENCONDATA)
 This table defines general information about constraints applied to the central dispatch process. It maps to SPDREGIONCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINTS and SPDINTERCONNECTORCONSTRAINT with the columns GECONID, EFFECTIVEDATE and VERSIONNO. Note the RHS values given in this table may not always be the ones used in dispatch, some RHS values are dynamically determined, for actual RHS values used in dispatch see the table DISPATCHCONSTRAINT.
 
-Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, CONSTRAINTTYPE, CONSTRAINTVALUE, DESCRIPTION, GENERICCONSTRAINTWEIGHT, LASTCHANGED, DISPATCH, PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
+Columns: GENCONID, EFFECTIVEDATE, VERSIONNO, [CONSTRAINTTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constrainttype), [CONSTRAINTVALUE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#constraintvalue), DESCRIPTION, GENERICCONSTRAINTWEIGHT, LASTCHANGED, DISPATCH, PREDISPATCH, STPASA, MTPASA, LIMITTYPE, REASON
 
 ## Causer Pays Data
 #### Four Second FCAS Data (FCAS_4_SECOND)
