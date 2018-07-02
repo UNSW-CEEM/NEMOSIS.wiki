@@ -112,8 +112,7 @@ The column name for the EFFECTIVEDATE values in the 'DISPATCHCONSTRAINT' table. 
 The column name for the VERSIONNO values in the 'DISPATCHCONSTRAINT' table. The purpose of this specific naming appears to be to clarify that these version numbers do not apply to the records of the 'DISPATCHCONSTRAINT' table but rather to the records of the 'GENCONDATA' table.
 
 ### GENERICCONSTRAINTWEIGHT
-The weighting factor for generic constraint penalties[(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the GENERICCONSTRAINTWEIGHT multiplied by the MARKET PRICE CAP multiplied by the VIOLATION DEGREE [(Constraint Formulation Guidelines)][refs].
-
+The weighting factor for generic constraint penalties [(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the GENERICCONSTRAINTWEIGHT multiplied by the MARKET PRICE CAP multiplied by the VIOLATION DEGREE [(Constraint Formulation Guidelines)][refs].
 
 ### HIGHBREAKPOINT
 ### INITIALMW
