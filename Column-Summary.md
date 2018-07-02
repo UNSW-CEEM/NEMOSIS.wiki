@@ -67,21 +67,54 @@ The total dispatched generation for a region. Units in MW. [(MMSDM Report)][refs
 The total dispatched load for a region. Units in MW. [(MMSDM Report)][refs].
 
 ### DISPATCHMODE
+The operational mode for fast start dispatch units [(MMSDM Report)][refs]. Possible values: empty, 0, 1, 2, 3, or 4. A empty value means the dispatch unit is not operating as a fast start generator. Information on the meaning of the operating modes is available here [(Fast Start Inflexibility Profile – Process Description)][refs].
+
 ### DUID
+The unique identifier for dispatch units. 
+
 ### EFFECTIVEDATE
+The time a which a record starts to apply, a record may exist before this date but should not effect the dispatch process. 
+
 ### ELEMENTNAME
+The name AEMO gives an element it is measuring for the purposes of fcas causer pays calculation. Note this column name is nem-data specific name as AEMO publishes the original data file with no header.
+
 ### ELEMENTNUMBER
+The number AEMO gives an element it is measuring for the purposes of fcas causer pays calculations. This number allows for matching between the 'ELEMENTS_FCAS_4_SECOND' table and the 'FCAS_4_SECOND' table. Note this column name is nem-data specific name as AEMO publishes the original data file with no header.
+
 ### ELEMENTTYPE
+The type of element being measured for the purposes of fcas causer pays calculations. Possible values are 'GEN', 'SYSTEM', 'LOAD', 'INTERCONNECTOR' or 'AGC'. Note it would appear the interpretation of these values is not straight forward with some 'GEN' types appearing to be dispatch units that are actually loads. While the only elements that appear as type 'LOAD' are potlines. Note this column name is nem-data specific name as AEMO publishes the original data file with no header.
+
 ### ENABLEMENTMAX
+The maximum energy dispatch value at which the corresponding FCAS bid will have a non zero availability [(GUIDE TO ANCILLARY SERVICES IN THE NATIONAL ELECTRICITY MARKET)][refs].  
+
 ### ENABLEMENTMIN
+The minimum energy dispatch value at which the corresponding FCAS bid will have a non zero availability [(GUIDE TO ANCILLARY SERVICES IN THE NATIONAL ELECTRICITY MARKET)][refs].  
+
 ### EXCESSGENERATION
+"MW quantity of excess" [(MMSDM Report)][refs].
+
 ### FACTOR
+The constraint matrix coefficient used for the given variable in the given constraint. 
+
 ### Fuel Source - Descriptor
+More detailed of the two fuel source columns, i.e. narrower categories. 
+
 ### Fuel Source - Primary
+Less detailed of the two fuel source columns, i.e. broader categories.
+
 ### GENCONID
+The unique identifier for generic constraints applied to the dispatch of the NEM. This is column name used for these values in most tables except 'DISPATCHCONSTRAINT'.
+
 ### GENCONID_EFFECTIVEDATE
+The column name for the EFFECTIVEDATE values in the 'DISPATCHCONSTRAINT' table. The purpose of this specific naming appears to be to clarify that these effective dates do not apply to the records of the 'DISPATCHCONSTRAINT' table but rather to the records of the 'GENCONDATA' table.
+
 ### GENCONID_VERSIONNO
+The column name for the VERSIONNO values in the 'DISPATCHCONSTRAINT' table. The purpose of this specific naming appears to be to clarify that these version numbers do not apply to the records of the 'DISPATCHCONSTRAINT' table but rather to the records of the 'GENCONDATA' table.
+
 ### GENERICCONSTRAINTWEIGHT
+The weighting factor for generic constraint penalties[(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the $GENERICCONSTRAINTWEIGHT \times MARKET PRICE CAP \times VIOLATION DEGREE$
+
+
 ### HIGHBREAKPOINT
 ### INITIALMW
 ### INITIALSUPPLY
@@ -169,4 +202,8 @@ Columns used in custom data sets available as tables in nem-data.
 MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/
 FCAS Model in NEMDE:
 https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Dispatch/Policy_and_Process/2017/FCAS-Model-in-NEMDE.pdf
+Fast Start Inflexibility Profile – Process Description: https://aemo.com.au/Datasource/Archives/Archive1081
+Guide to Ancillary Services in the National Electricity Market:
+http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-reliability/Ancillary-services
+
 
