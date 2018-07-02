@@ -112,7 +112,7 @@ The total dispatched load for a region. Units in MW. [(MMSDM Report)][refs].
 ### Participant
 ### PREDISPATCH
 ### PRICE_STATUS
-### PRICEBAND1 - PRICEBAND10
+### PRICEBAND1 to PRICEBAND10
 ### RAISE5MIN
 ### RAISE5MINLOCALDISPATCH
 ### RAISE5MINRRP
