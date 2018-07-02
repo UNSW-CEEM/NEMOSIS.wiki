@@ -37,7 +37,11 @@ The total target generation and imports for a region at the end of a dispatch in
 Unique identifier for applying constraint factors, each connection point maps to a dispatch unit, it is unclear if this is a one to one mapping or a one to many mapping. The mapping is set out in the 'DUDETAILSUMMARY' table.
 
 ### CONSTRAINTID
+The unique constraint identifiers, this name only applies to the 'DISPATCHCONSTRAINT' table, in other tables the same values are given the name 'GENCONID', it is unclear why this difference exists. 
+
 ### CONSTRAINTTYPE
+The inequality type of the constraint. Possible values: '=', '>=', '<='.
+
 ### CONSTRAINTVALUE
 ### DEMAND_AND_NONSCHEDGEN
 ### DEMANDFORECAST
