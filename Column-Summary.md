@@ -22,11 +22,17 @@ The total energy load bid as available [(MMSDM Report)][refs]. Units in MW.
 The capacity bids for the price quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in MW.
 
 ### BIDTYPE
-The market to which a particular bid applies, either the energy market or one of the 8 FCAS markets. Also used in constraint data sets to specify which market a factor in a constraint applies to. 
+The market to which a particular bid applies, either the energy market or one of the 8 FCAS markets. Also used in constraint data sets to specify which market a factor in a constraint applies to. Possible values: 'ENERGY', 'RAISEREG', 'LOWERREG', 'RAISE6SEC', 'LOWER6SEC', 'RAISE60SEC', 'LOWER60SEC', 'RAISE5MIN', or 'LOWER5MIN'. 
 
 ### Category
+The category of a dispatch unit denotes whether a dispatch unit is a market of non-market unit. Possible values 'Non-Market' or 'Market'.
+
 ### Classification
+The classification of a generator denotes schedule type, possible values are 'Scheduled', 'Non-Scheduled' or 'Semi-Scheduled.
+
 ### CLEAREDSUPPLY
+The total target generation and imports for a region at the end of a dispatch interval [(MMSDM Report)][refs]. Unclear if 'imports' includes exports as a negative in the sum or if exports are ignored.
+
 ### CONNECTIONPOINTID
 ### CONSTRAINTID
 ### CONSTRAINTTYPE
