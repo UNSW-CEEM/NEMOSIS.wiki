@@ -17,7 +17,7 @@ The following tables all contain the column SETTLEMENTDATE in the context of the
 #### Generator and Load Dispatch (DISPATCHLOAD)
 This table reports the results of the central dispatch process by 5 min interval and by dispatch unit. 
 
-Columns: SETTLEMENTDATE, DUID, INTERVENTION, DISPATCHMODE, AGCSTATUS, INITIALMW, TOTALCLEARED, RAMPDOWNRATE, RAMPUPRATE, LOWER5MIN, LOWER60SEC, LOWER6SEC, RAISE5MIN, RAISE60SEC, RAISE6SEC, LOWERREG, RAISEREG, SEMIDISPATCHCAP, AVAILABILITY.
+Columns: SETTLEMENTDATE, DUID, INTERVENTION, DISPATCHMODE, [AGCSTATUS](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#agcstatus), INITIALMW, TOTALCLEARED, RAMPDOWNRATE, RAMPUPRATE, LOWER5MIN, LOWER60SEC, LOWER6SEC, RAISE5MIN, RAISE60SEC, RAISE6SEC, LOWERREG, RAISEREG, SEMIDISPATCHCAP, AVAILABILITY.
 
 #### Regional Dispatch Summary (DISPATCHREGIONSUM)
 This table reports the results of the central dispatch process by 5 min interval and by market region.
