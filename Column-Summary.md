@@ -5,7 +5,7 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
-This column denotes the status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][MMSDM Report]. 
+This column denotes the status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [1][MMSDM Report]. 
 
 ### Aggregation
 ### AVAILABILITY
