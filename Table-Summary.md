@@ -100,7 +100,7 @@ Columns: VARIABLENUMBER, VARIABLETYPE.
 #### Registration Master List (MASTER_REGISTRATION_LIST)
 This table provides registration data for generators and loads in the NEM. It is derived from excel sheet provide by AEMO [here](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Note nem-data uses the Generators and Scheduled Loads tab, but drops duplicate entries for the same DUID values, this removes unit level information such as capacity, but enables the data set to more easily combined with other data sets.
  
-Columns: Participant, Station Name ,Region ,Dispatch Type, Category, Classification, Fuel Source - Primary, Fuel Source - Descriptor, Technology Type - Primary, Technology Type - Descriptor , [Aggregation](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#aggregation), DUID.
+Columns: Participant, Station Name ,Region ,Dispatch Type, [Category](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#category), [Classification](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#classification), Fuel Source - Primary, Fuel Source - Descriptor, Technology Type - Primary, Technology Type - Descriptor , [Aggregation](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#aggregation), DUID.
 
 
 
