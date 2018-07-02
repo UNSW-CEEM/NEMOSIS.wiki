@@ -66,8 +66,6 @@ The total dispatched generation for a region. Units in MW. [(MMSDM Report)][refs
 ### DISPATCHABLELOAD
 The total dispatched load for a region. Units in MW. [(MMSDM Report)][refs].
 
-### DISPATCHINTERVAL
-### DISPATCHINTERVAL
 ### DISPATCHMODE
 ### DUID
 ### EFFECTIVEDATE
