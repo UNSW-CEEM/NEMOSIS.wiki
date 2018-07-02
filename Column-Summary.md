@@ -61,9 +61,11 @@ Used as a flag to indicate if a constraint is used for dispatch runs of NEMDE, 0
 Denotes if a dispatch unit is generator or load. Possible values: 'Generator' or 'Load'. 
 
 ### DISPATCHABLEGENERATION
-The total dispatched generation for a region. Units in MW.
+The total dispatched generation for a region. Units in MW. [(MMSDM Report)][refs].
 
 ### DISPATCHABLELOAD
+The total dispatched load for a region. Units in MW. [(MMSDM Report)][refs].
+
 ### DISPATCHINTERVAL
 ### DISPATCHINTERVAL
 ### DISPATCHMODE
