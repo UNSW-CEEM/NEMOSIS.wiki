@@ -62,7 +62,7 @@ Columns: REGIONID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, LASTCHANGED, [BID
 This table defines constraint matrix coefficients for connection points, the absence of factor implies a zero coefficient.
 Note the table just defines constraints as they relate to regions, a full definition of any one constrain may require combining data from GENCONDATA, SPDREGIONCONSTRAINT, SPDINTERCONNECTORCONSTRAINT, SPDCONNECTIONPOINTCONSTRAINT and DISPATCHCONSTRAINT.
 
-Columns: CONNECTIONPOINTID, EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), LASTCHANGED.
+Columns: [CONNECTIONPOINTID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#connectionpointid), EFFECTIVEDATE, VERSIONNO, GENCONID, FACTOR, [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), LASTCHANGED.
 
 #### Interconnector constraints  (SPDINTERCONNECTORCONSTRAINT)
 This table defines constraint matrix coefficients for interconnectors, the absence of factor implies a zero coefficient.
