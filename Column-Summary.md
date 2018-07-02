@@ -5,6 +5,8 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
+This column denotes the status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][MMSDM Report]. 
+
 ### Aggregation
 ### AVAILABILITY
 ### AVAILABLEGENERATION
@@ -140,5 +142,8 @@ These are columns taken directly from AEMO data sets, the names of these columns
 ### VIOLATIONDEGREE
 
 ## Custom Data Columns
-Columns used in custom data sets available as tables in nem-data. 
+Columns used in custom data sets available as tables in nem-data.
+
+# References
+[MMSD Report]: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/
 
