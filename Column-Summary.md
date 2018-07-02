@@ -16,19 +16,14 @@ The maximum capacity that could have been supplied by a dispatch unit during a d
 The total energy generation bid as available [(MMSDM Report)][refs]. Units in MW.
 
 ### AVAILABLELOAD
+The total energy load bid as available [(MMSDM Report)][refs]. Units in MW.
 
+### BANDAVAIL1 to BANDAVAIL10
+The capacity bids for the price quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in MW.
 
-### BANDAVAIL1
-### BANDAVAIL10
-### BANDAVAIL2
-### BANDAVAIL3
-### BANDAVAIL4
-### BANDAVAIL5
-### BANDAVAIL6
-### BANDAVAIL7
-### BANDAVAIL8
-### BANDAVAIL9
 ### BIDTYPE
+The market to which a particular bid applies, either the energy market or one of the 8 FCAS markets. Also used in constraint data sets to specify which market a constraint applies to. 
+
 ### Category
 ### Classification
 ### CLEAREDSUPPLY
