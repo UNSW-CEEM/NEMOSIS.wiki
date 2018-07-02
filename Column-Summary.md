@@ -34,6 +34,8 @@ The classification of a generator denotes schedule type, possible values are 'Sc
 The total target generation and imports for a region at the end of a dispatch interval [(MMSDM Report)][refs]. Unclear if 'imports' includes exports as a negative in the sum or if exports are ignored.
 
 ### CONNECTIONPOINTID
+Unique identifier for applying constraint factors, each connection point maps to a dispatch unit, it is unclear if this is a one to one mapping or a one to many mapping. The mapping is set out in the 'DUDETAILSUMMARY' table.
+
 ### CONSTRAINTID
 ### CONSTRAINTTYPE
 ### CONSTRAINTVALUE
