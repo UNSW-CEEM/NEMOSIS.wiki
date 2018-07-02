@@ -48,10 +48,15 @@ The RHS value of a constraint.
 ### DEMAND_AND_NONSCHEDGEN
 Total of target scheduled generation (think this includes semi-scheduled), imports (think this includes exports as a negative) and non-scheduled generation [(MMSDM Report)][refs].
 
-
 ### DEMANDFORECAST
+"5 min forecast adjust" [(MMSDM Report)][refs]. Unclear what this means.
+
 ### DESCRIPTION
+"Details of the plant that is not in service" [(MMSDM Report)][refs].
+
 ### DISPATCH
+Used as a flag to indicate if a constraint is used for dispatch runs of NEMDE, 0 if not used, 1 if used [(MMSDM Report)][refs]. 
+
 ### Dispatch Type
 ### DISPATCHABLEGENERATION
 ### DISPATCHABLELOAD
