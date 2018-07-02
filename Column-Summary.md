@@ -112,7 +112,7 @@ The column name for the EFFECTIVEDATE values in the 'DISPATCHCONSTRAINT' table. 
 The column name for the VERSIONNO values in the 'DISPATCHCONSTRAINT' table. The purpose of this specific naming appears to be to clarify that these version numbers do not apply to the records of the 'DISPATCHCONSTRAINT' table but rather to the records of the 'GENCONDATA' table.
 
 ### GENERICCONSTRAINTWEIGHT
-The weighting factor for generic constraint penalties[(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the GENERICCONSTRAINTWEIGHT \times MARKET PRICE CAP \times VIOLATION DEGREE
+The weighting factor for generic constraint penalties[(MMSDM Report)][refs]. Generic constraints are elastic constraints, meaning they can be violated, however this violation comes at a cost in the objective function. The cost is determined as the GENERICCONSTRAINTWEIGHT multiplied by the MARKET PRICE CAP multiplied by the VIOLATION DEGREE [(Constraint Formulation Guidelines)][refs].
 
 
 ### HIGHBREAKPOINT
@@ -205,5 +205,7 @@ https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/D
 Fast Start Inflexibility Profile – Process Description: https://aemo.com.au/Datasource/Archives/Archive1081
 Guide to Ancillary Services in the National Electricity Market:
 http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-reliability/Ancillary-services
+Constraint Formulation Guidelines:
+http://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Congestion-Information/2016/Constraint_Formulation_Guidelines_v10_1.pdf
 
 
