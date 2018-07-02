@@ -40,10 +40,15 @@ Unique identifier for applying constraint factors, each connection point maps to
 The unique constraint identifiers, this name only applies to the 'DISPATCHCONSTRAINT' table, in other tables the same values are given the name 'GENCONID', it is unclear why this difference exists. 
 
 ### CONSTRAINTTYPE
-The inequality type of the constraint. Possible values: '=', '>=', '<='.
+The inequality type of the constraint. Possible values: '=', '>=', '<=' [(MMSDM Report)][refs].
 
 ### CONSTRAINTVALUE
+The RHS value of a constraint. 
+
 ### DEMAND_AND_NONSCHEDGEN
+Total of target scheduled generation (think this includes semi-scheduled), imports (think this includes exports as a negative) and non-scheduled generation [(MMSDM Report)][refs].
+
+
 ### DEMANDFORECAST
 ### DESCRIPTION
 ### DISPATCH
