@@ -184,61 +184,132 @@ The price at the regional reference node for the LOWERREG FCAS service. Units in
 "$ Value of binding constraint" [(MMSDM Report)][refs]. Consider using this value with caution, unclear if AEMO uses the same pricing methodology for constraints as 'marginal load'.  
 
 ### MAXAVAIL
-
+The cap on the dispatch a service dispatch units submit with their capacity bids, this over rides the total capacity of the bids provided. Units in MW. 
 
 ### MTPASA
+Flags if constraints are enabled for MTPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
+
 ### NAME
+Appears to have originally contained the names of market or network objects that FCAS elements mapped to, however these names seem to have been replaced with generic name types. Possible values are '*MMS MarketName*', '* No MarketName *' or '*MarketName*'.
+
 ### NETINTERCHANGE
+The sum of imports and exports for a region including losses, i.e. in a two region system with power flowing between the regions the sum of the NETINTERCHANGE for the two regions would equal the losses due to power flow on the interconnetor. Interestingly when a total loss value for the NEM is derived by summing all NETINTERCHANGE values the result is different from summing the LOSSES from the 'DISPATCHINTERCONNECTOR' table. Although it is not explicitly stated this may be due to the fact that NETINTERCHANGE is derived by averaging flows across and interval and LOSSES is derived from the dispatch targets for the end of the interval. Units in MW. [(MMSDM Report)][refs]
+
 ### OFFERDATE
+The date time a bid was submitted.
+
 ### Participant
+The name of the participant who owns the corresponding dispatch unit.
+
 ### PREDISPATCH
+Flags if constraints are enabled for PREDISPATCH runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
+
 ### PRICE_STATUS
+"Status of regional prices for this dispatch" [(MMSDM Report)][refs].
+
 ### PRICEBAND1 to PRICEBAND10
+The price bids for the capacity quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in $ per MW per h.
+
 ### RAISE5MIN
+The volume of the RAISE5MIN FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### RAISE5MINLOCALDISPATCH
+The volume of the RAISE5MIN FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### RAISE5MINRRP
+The price at the regional reference node for the RAISE5MIN FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### RAISE60SEC
+The volume of the RAISE60SEC FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### RAISE60SECLOCALDISPATCH
+The volume of the RAISE60SEC FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### RAISE60SECRRP
+The price at the regional reference node for the RAISE60SEC FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### RAISE6SEC
+The volume of the RAISE6SEC FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### RAISE6SECLOCALDISPATCH
+The volume of the RAISE6SEC FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### RAISE6SECRRP
+The price at the regional reference node for the RAISE6SEC FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### RAISEREG
+The volume of the RAISEREG FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
+
 ### RAISEREGLOCALDISPATCH
+The volume of the RAISEREG FCAS service enabled in a region for a 5 min dispatch interval. Units in MW.
+
 ### RAISEREGRRP
+The price at the regional reference node for the RAISEREG FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
+
 ### RAMPDOWNRATE
-### RAMPDOWNRATE
+
 ### RAMPUPRATE
+
 ### REASON
+
 ### Region
+
 ### REGIONID
+
 ### RHS
+
 ### RRP
+
 ### RUNNO
+
 ### SCADAVALUE
+
 ### SEMIDISPATCHCAP
+
 ### SEMISCHEDULE_CLEAREDMW
+
 ### SEMISCHEDULE_COMPLIANCEMW
+
 ### SETTLEMENTDATE
+
 ### Station Name
+
 ### STPASA
+
 ### T1
+
 ### T2
+
 ### T3
+
 ### T4
+
 ### Technology Type - Descriptor
+
 ### Technology Type - Primary
+
 ### TIMESTAMP
+
 ### TOTALCLEARED
+
 ### TOTALDEMAND
+
 ### TOTALINTERMITTENTGENERATION
+
 ### UIGF
+
 ### VALUE
+
 ### VALUEQUALITY
+
 ### VARIABLENUMBER
+
 ### VARIABLENUMBER
+
 ### VARIABLETYPE
+
 ### VERSIONNO
+
 ### VIOLATIONDEGREE
 
 ## Custom Data Columns
