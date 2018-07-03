@@ -247,71 +247,101 @@ The volume of the RAISEREG FCAS service enabled in a region for a 5 min dispatch
 The price at the regional reference node for the RAISEREG FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
 
 ### RAMPDOWNRATE
-The rate a which a dispatch unit can lower its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table.
+The rate a which a dispatch unit can lower its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table. [(MMSDM Report)][refs]. Units in MW per h.
 
 ### RAMPUPRATE
+The rate a which a dispatch unit can increase its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table [(MMSDM Report)][refs]. Units in MW per h.
 
 ### REASON
+"The contingency or reason for the constraint" [(MMSDM Report)][refs].
 
 ### Region
+The column that provides dispatch unit's region id's in the Master Registration List.
 
 ### REGIONID
+The unique identifier for regions in the NEM. For current records the possible values are 'QLD1', 'NSW1', 'VIC1', 'SA1' and 'TAS1'.
 
 ### RHS
+The right hand side value for generic constraints. Note the value may differ from 'GENCONDATA' to 'DISPATCHCONSTRAINT' as some constraints have their RHS value adjusted in each interval e.g. FCAS constraints that depend on load relief [(Constraint Formulation Guidelines)][refs].
 
 ### RRP
+The price at the regional reference node for the ENERGY service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
 
 ### RUNNO
+The dispatch run number, should always be 1 in tables provided by nem-data [(MMSDM Report)][refs].
 
 ### SCADAVALUE
+The actual MW output (or consumption) for the dispatch unit at the time given [(MMSDM Report)][refs]. 
 
 ### SEMIDISPATCHCAP
+Flag for semi-scheduled unit for if there capacity is capped by their dispatch target (TOTALCLEARED) [(MMSDM Report)][refs]. Possible values: 0 if uncapped, 1 if capped.
 
 ### SEMISCHEDULE_CLEAREDMW
+"Regional aggregated Semi-Schedule generator Cleared MW" [(MMSDM Report)][refs]. Phrasing with "Cleared" suggests this refers to the target MW output rather than the actual.
 
 ### SEMISCHEDULE_COMPLIANCEMW
+"Regional aggregated Semi-Schedule generator Cleared MW where SemiDispatch cap is enforced" [(MMSDM Report)][refs].
+Phrasing with "Cleared" suggests this refers to the target MW output rather than the actual.
 
 ### SETTLEMENTDATE
+The date time to which a record applies, this can refer to a day, a half hour period or a 5 min period. 
 
 ### Station Name
+The name of the station to which a dispatch unit belongs.
 
 ### STPASA
+Flags if constraints are enabled for STPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
 
 ### T1
+The length of time a fast start unit needs between receiving a dispatch instruction and being dispatch. Units in  min.[(Fast Start Inflexibility Profile – Process Description)][refs][(MMSDM Report)][refs]
 
 ### T2
+The length of time a fast start unit needs to ramp up to minimum load. Units in  min.[(Fast Start Inflexibility Profile – Process Description)][refs][(MMSDM Report)][refs]
 
 ### T3
+The minimum time a fast start unit must spend at or above its minimum load. Units in  min.[(Fast Start Inflexibility Profile – Process Description)][refs][(MMSDM Report)][refs]
 
 ### T4
+The length time a fast start unit needs to ramp down from minimum load. Units in  min.[(Fast Start Inflexibility Profile – Process Description)][refs][(MMSDM Report)][refs]
 
 ### Technology Type - Descriptor
+The technology the dispatch unit is using, broader category.
 
 ### Technology Type - Primary
+The technology the dispatch unit is using, narrower category.
 
 ### TIMESTAMP
+The time to which an FCAS 4 second value applies. Note this is a nem-data name not an AEMO name, as the raw data is provided without headers.
 
 ### TOTALCLEARED
+The energy dispatch target for the end of the dispatch period for a dispatch unit. Units in MW. [(MMSDM Report)][refs]
 
 ### TOTALDEMAND
+Regional demand, not including load from dispatch units. [(MMSDM Report)][refs]
 
 ### TOTALINTERMITTENTGENERATION
+"Allowance made for non-scheduled generation in the demand forecast (MW)". [(MMSDM Report)][refs]
 
 ### UIGF
+"Regional aggregated Unconstrained Intermittent Generation Forecast of Semischeduled generation (MW)". [(MMSDM Report)][refs]
 
 ### VALUE
+The measured value in 4 second FCAS data.  Note this is a nem-data name not an AEMO name, as the raw data is provided without headers.
 
 ### VALUEQUALITY
+The measured value in 4 second FCAS data.  Note this is a nem-data name not an AEMO name, as the raw data is provided without headers.
 
 ### VARIABLENUMBER
-
-### VARIABLENUMBER
+Unique identifier used for variable type in the FCAS 4 second data.  Note this is a nem-data name not an AEMO name, as the raw data is provided without headers.
 
 ### VARIABLETYPE
+The type of measurement that an FCAS variable number refers to. Possible values are available through the reference.  Note this is a nem-data name not an AEMO name, as the raw data is provided without headers. [(ANCILLARY SERVICES MARKET CAUSER PAYS DATA)][refs]
 
 ### VERSIONNO
+The version number of a record applies after EFFECTIVEDATE i.e. effective data is first used to distinguish between versions and then if two records have the same EFFECTIVEDATE then version number is used.  [(MMSDM Report)][refs]
 
 ### VIOLATIONDEGREE
+The degree to which a constraint is violated. [(MMSDM Report)][refs]
 
 ## Custom Data Columns
 Columns used in custom data sets available as tables in nem-data.
@@ -328,5 +358,7 @@ https://aemo.com.au/Datasource/Archives/Archive1081
 http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-reliability/Ancillary-services
 #### Constraint Formulation Guidelines:
 http://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Congestion-Information/2016/Constraint_Formulation_Guidelines_v10_1.pdf
+#### ANCILLARY SERVICES MARKET CAUSER PAYS DATA
+https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data
 
 
