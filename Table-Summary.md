@@ -19,6 +19,12 @@ This table reports the results of the central dispatch process by 5 min interval
 
 Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [DUID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#duid), [INTERVENTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#intervention), [DISPATCHMODE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#dispatchmode), [AGCSTATUS](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#agcstatus), [INITIALMW](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#initialmw), [TOTALCLEARED](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#totalcleared), [RAMPDOWNRATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#rampdownrate), [RAMPUPRATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#rampuprate), [LOWER5MIN](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lower5min), [LOWER60SEC](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lower60sec), [LOWER6SEC](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lower6sec), [RAISE5MIN](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise5min), [RAISE60SEC](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise60sec), [RAISE6SEC](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise6sec), [LOWERREG](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lowerreg), [RAISEREG](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raisereg), [SEMIDISPATCHCAP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#semidispatchcap), [AVAILABILITY](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#availability).
 
+#### Interconnector Dispatch (DISPATCHINTERCONNECTORRES)
+This table reports the results of the central dispatch process by 5 min interval and by interconnector.
+
+Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [INTERCONNECTORID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#interconnectorid), [INTERVENTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#intervention), METEREDMWFLOW, MWFLOW, MWLOSSES.
+
+
 #### Regional Dispatch Summary (DISPATCHREGIONSUM)
 This table reports the results of the central dispatch process by 5 min interval and by market region.
  
