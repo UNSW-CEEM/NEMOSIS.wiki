@@ -347,7 +347,6 @@ The degree to which a constraint is violated. [(MMSDM Report)][refs]
 Columns used in custom data sets available as tables in nem-data.
 
 # References
-[refs]: https://github.com/nick-gorman/nem-data/wiki/Column-Summary#references
 
 #### MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf
 #### FCAS Model in NEMDE:
