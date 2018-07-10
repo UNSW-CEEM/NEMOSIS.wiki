@@ -349,7 +349,7 @@ Columns used in custom data sets available as tables in nem-data.
 # References
 [refs]: https://github.com/nick-gorman/nem-data/wiki/Column-Summary#references
 
-#### MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/
+#### MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf
 #### FCAS Model in NEMDE:
 https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Dispatch/Policy_and_Process/2017/FCAS-Model-in-NEMDE.pdf
 #### Fast Start Inflexibility Profile – Process Description: 
