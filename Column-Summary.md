@@ -58,7 +58,10 @@ Total of target scheduled generation (think this includes semi-scheduled), impor
 Used as a flag to indicate if a constraint is used for dispatch runs of NEMDE, 0 if not used, 1 if used [(MMSDM Report)][refs]. 
 
 ### Dispatch Type
-Denotes if a dispatch unit is generator or load. Possible values: 'Generator' or 'Load'. 
+Denotes if a dispatch unit is generator or load. Possible values: 'Generator' or 'Load'.
+
+### DISPATCHTYPE
+Same as above, except this name applies inside the MMS [(MMSDM Report)][refs]. Possible values are 'GENERATOR' and 'LOAD'.
 
 ### DISPATCHABLEGENERATION
 The total dispatched generation for a region. Units in MW. [(MMSDM Report)][refs].
@@ -68,6 +71,9 @@ The total dispatched load for a region. Units in MW. [(MMSDM Report)][refs].
 
 ### DISPATCHMODE
 The operational mode for fast start dispatch units [(MMSDM Report)][refs]. Possible values: empty, 0, 1, 2, 3, or 4. A empty value means the dispatch unit is not operating as a fast start generator. Information on the meaning of the operating modes is available here [(Fast Start Inflexibility Profile – Process Description)][refs].
+
+### DISTRIBUTIONLOSSFACTOR
+"The distribution loss factor to the currently assigned connection point" [(MMSDM Report)][refs].
 
 ### DUID
 The unique identifier for dispatch units. 
@@ -89,6 +95,9 @@ The maximum energy dispatch value at which the corresponding FCAS bid will have 
 
 ### ENABLEMENTMIN
 The minimum energy dispatch value at which the corresponding FCAS bid will have a non zero availability [(GUIDE TO ANCILLARY SERVICES IN THE NATIONAL ELECTRICITY MARKET)][refs].  
+
+### END_DATE
+Time at which the record topped applying [(MMSDM Report)][refs].
 
 ### EXCESSGENERATION
 "MW quantity of excess" [(MMSDM Report)][refs].
@@ -184,7 +193,13 @@ The price at the regional reference node for the LOWERREG FCAS service. Units in
 "$ Value of binding constraint" [(MMSDM Report)][refs]. Consider using this value with caution, unclear if AEMO uses the same pricing methodology for constraints as 'marginal load'.  
 
 ### MAXAVAIL
-The cap on the dispatch a service dispatch units submit with their capacity bids, this over rides the total capacity of the bids provided. Units in MW. 
+The cap on the dispatch a service dispatch units submit with their capacity bids, this over rides the total capacity of the bids provided. Units in MW.
+
+### MAX_RAMP_RATE_DOWN
+"Maximum ramp up rate for Unit (Mw/min)- from DUDetail table" [(MMSDM Report)][refs].
+
+### MAX_RAMP_RATE_UP
+"Maximum ramp down rate for Unit (Mw/min) - from DUDetail table" [(MMSDM Report)][refs].
 
 ### METEREDMWFLOW
 "Metered MW Flow from SCADA." [(MMSDM Report)][refs]
@@ -209,6 +224,9 @@ The date time a bid was submitted.
 
 ### Participant
 The name of the participant who owns the corresponding dispatch unit.
+
+### PARTICIPANTID
+The unique identifier for a participant. 
 
 ### PREDISPATCH
 Flags if constraints are enabled for PREDISPATCH runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
@@ -280,7 +298,10 @@ The price at the regional reference node for the ENERGY service. Units in $ per 
 The dispatch run number, should always be 1 in tables provided by nem-data [(MMSDM Report)][refs].
 
 ### SCADAVALUE
-The actual MW output (or consumption) for the dispatch unit at the time given [(MMSDM Report)][refs]. 
+The actual MW output (or consumption) for the dispatch unit at the time given [(MMSDM Report)][refs].
+
+### SCHEDULE_TYPE
+The schedule type, possible values are 'SCHEDULED', 'NON-SCHEDULED' or 'SEMI-SCHEDULED' [(MMSDM Report)][refs].
 
 ### SEMIDISPATCHCAP
 Flag for semi-scheduled unit for if there capacity is capped by their dispatch target (TOTALCLEARED) [(MMSDM Report)][refs]. Possible values: 0 if uncapped, 1 if capped.
@@ -298,8 +319,14 @@ The date time to which a record applies, this can refer to a day, a half hour pe
 ### Station Name
 The name of the station to which a dispatch unit belongs.
 
+### STATIONID
+The unique identifier for a station.
+
 ### START_DATE
 The time from which a record applies, similar to EFFECTIVEDATE [(MMSDM Report)][refs].
+
+### STARTTYPE
+Unit start type, fast start plants can submit dispatch inflexibility profiles. Possible values 'FAST', 'SLOW' or 'NOT DISPATCHED'. [(MMSDM Report)][refs]
 
 ### STPASA
 Flags if constraints are enabled for STPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
@@ -333,6 +360,9 @@ Regional demand, not including load from dispatch units. [(MMSDM Report)][refs]
 
 ### TOTALINTERMITTENTGENERATION
 "Allowance made for non-scheduled generation in the demand forecast (MW)". [(MMSDM Report)][refs]
+
+### TRANSMISSIONLOSSFACTOR
+"The transmission level loss factor for currently assigned connection point" [(MMSDM Report)][refs].
 
 ### UIGF
 "Regional aggregated Unconstrained Intermittent Generation Forecast of Semischeduled generation (MW)". [(MMSDM Report)][refs]
