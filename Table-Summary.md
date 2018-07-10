@@ -22,7 +22,7 @@ Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Su
 #### Interconnector Dispatch (DISPATCHINTERCONNECTORRES)
 This table reports the results of the central dispatch process by 5 min interval and by interconnector.
 
-Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [INTERCONNECTORID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#interconnectorid), [INTERVENTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#intervention), METEREDMWFLOW, MWFLOW, MWLOSSES.
+Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [INTERCONNECTORID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#interconnectorid), [INTERVENTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#intervention), [METEREDMWFLOW](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#meteredmwflow), [MWFLOW](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#mwflow), [MWLOSSES](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#mwlosses).
 
 
 #### Regional Dispatch Summary (DISPATCHREGIONSUM)
