@@ -186,6 +186,15 @@ The price at the regional reference node for the LOWERREG FCAS service. Units in
 ### MAXAVAIL
 The cap on the dispatch a service dispatch units submit with their capacity bids, this over rides the total capacity of the bids provided. Units in MW. 
 
+### METEREDMWFLOW
+"Metered MW Flow from SCADA." [(MMSDM Report)][refs]
+
+### MWFLOW
+"Target MW Flow for next 5 mins." [(MMSDM Report)][refs]
+
+### MWLOSSES
+"Calculated MW Losses" [(MMSDM Report)][refs]
+
 ### MTPASA
 Flags if constraints are enabled for MTPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
 
