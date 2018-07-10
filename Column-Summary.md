@@ -298,6 +298,9 @@ The date time to which a record applies, this can refer to a day, a half hour pe
 ### Station Name
 The name of the station to which a dispatch unit belongs.
 
+### START_DATE
+The time from which a record applies, similar to EFFECTIVEDATE [(MMSDM Report)][refs].
+
 ### STPASA
 Flags if constraints are enabled for STPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
 
