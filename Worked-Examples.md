@@ -1,4 +1,4 @@
-# Single Filtered Query of Dispatch Targets
+# Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
 * The query is given a name, this will be used when nem-data saves the results as a csv
 * A start and end time are given
