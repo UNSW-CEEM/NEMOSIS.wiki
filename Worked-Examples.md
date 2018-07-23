@@ -12,7 +12,7 @@ The query can be run using the 'Run queries' button. It can also be saved and lo
 
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/single%20query.JPG)
 
-## SCADA Data of just Solar generators
+## SCADA Data for Solar generators
 This example outlines how to query for scada data and generator fuel types, additionally it demonstrates how to merge data sets.
 * In the AEMO database generator information and unit scada data are stored separately, therefore in order create a data set of scada data for just solar generators we need to query two data sets.
 * First all the scada data is pulled unfiltered, then all the fuel type data is pulled from the Master Registration List but is filtered to just return 'Solar' generators.
