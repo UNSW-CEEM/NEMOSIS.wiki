@@ -19,6 +19,8 @@ This example outlines how to query for scada data and generator fuel types, addi
 * When an inner join is used to merge the data sets on the 'DUID' column all non solar generators are excluded from the result as they are not in the right hand table 
 * In this example query names not only provide file names for saving data, but are also referenced when merging data.
 * Start and end times are not given for the Master Registration List as this is a static tables and its contents does not change with respect to time
-The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
+
+The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
+
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
 
