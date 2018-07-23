@@ -1,4 +1,4 @@
-# Filtered Query of Dispatch Targets
+## Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
 * The query is given a name, this will be used when nem-data saves the results as a csv
 * A start and end time are given
@@ -11,3 +11,14 @@ This example out lines how to construct a query for dispatch targets of a single
 The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_one.pkl).
 
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/single%20query.JPG)
+
+## SCADA Data of just Solar generators
+This example outlines how to query for scada data and generator fuel types, additionally it demonstrates how to merge data sets.
+* In the AEMO database fuel type and generator information and unit scada data are stored separately, therefore in order create a data set of scada data for just solar generators we need to query two data sets.
+* First all the scada data is pulled unfiltered, then all the fuel type data is pulled from the Master Registration List, but is filtered to just return 'Solar' generators.
+* When a inner join is used to merge the data sets on the 'DUID' column all non solar generators are excluded from the result as they are non in the right hand table 
+* In this example query names not only provide file names for saving data, but can also be reference when merging data.
+* Start and end times are not given for the Master Registration List as this is a static tables and its contents does not change with respect to time
+The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
+![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
+
