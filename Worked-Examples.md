@@ -1,3 +1,6 @@
+## Getting Started: Master Registration List
+A great place to start exploring the AEMO data sets is the Master Registration List, this the name
+
 ## Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
 * The query is given a name, this will be used when nem-data saves the results as a csv
