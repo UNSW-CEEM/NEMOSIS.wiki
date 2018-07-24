@@ -7,7 +7,7 @@ A great place to start exploring the AEMO data sets is the list of Generators an
 * You will also need to create two new folders on you computer, one for the raw data cache and one to save the results in. Then provide the paths to these folder to nem-data in the text entry boxes provided.
 * Now you should be ready to run the query, click the 'Run queries' button. Any time you run a query that requires new data to be downloaded it may take some time while nem-data creates and formats the local data cache.
 
-Now the data should be ready for you to view. Explore the generator set and try using generators DUIDs to filter other queries like those outlined below.
+Now the data should be ready for you to view. Explore the generator set and try using generator's DUIDs to filter other queries like those outlined below.
 
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
 
