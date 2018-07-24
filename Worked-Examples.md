@@ -9,7 +9,7 @@ A great place to start exploring the AEMO data sets is the list of Generators an
 
 Now the data should be ready for you to view. Explore the generator set and try using generator's DUIDs to filter other queries like those outlined below.
 
-![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
+![Example query](https://github.com/nick-gorman/wiki_images/blob/master/gen%20list%20query.JPG)
 
 ## Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
