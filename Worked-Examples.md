@@ -1,5 +1,5 @@
 ## Getting Started: Generators and Scheduled Loads
-A great place to start exploring the AEMO data sets is the list of Generators and Scheduled Loads, this data is from AEMO's list of [registrations](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Access it through nem-data by following the steps below.
+A great place to start exploring the AEMO data sets is the list of Generators and Scheduled Loads, this data is from AEMO's list of [registrations](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Access it through nem-data by following the steps below, where a predefined session is used.
 * Follow this [link](https://github.com/CEEM-UNSW/nem-data/releases) and download the latest release of the graphical user interface as an executable file.
 * Download the session file for this example [here](https://github.com/nick-gorman/wiki_images/raw/master/example_zero.pkl)
 * Open the nem-data.exe file, windows will not recognise this file so you need to inform it that it is safe to run, click through any warnings
@@ -13,7 +13,7 @@ Now the data should be ready for you to view. Explore the generator set and try 
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/gen%20list%20query.JPG)
 
 ## Filtered Query of Dispatch Targets
-This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
+This example outlines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm). The steps below describes how to create your own query from scratch.
 * The query is given a name, this will be used when nem-data saves the results as a csv
 * A start and end time are given
 * The DISPATCH_LOAD table is selected as this contains the dispatch targets data
