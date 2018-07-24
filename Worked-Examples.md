@@ -2,7 +2,7 @@
 A great place to start exploring the AEMO data sets is the list of Generators and Scheduled Loads, this data is from AEMO's list of [registrations](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Access it through nem-data by following the steps below.
 * Follow this [link](https://github.com/CEEM-UNSW/nem-data/releases) and download the latest release of the graphical user interface as an executable file.
 * Download the session file for this example [here](https://github.com/nick-gorman/wiki_images/raw/master/example_zero.pkl)
-* Open the nem-data.exe file, windows will not recognise this file so you need to inform it is safe to run, click through any warnings
+* Open the nem-data.exe file, windows will not recognise this file so you need to inform it that it is safe to run, click through any warnings
 * Click the load session button and then select the example_zero.pkl file you just downloaded
 * You will also need to create two new folders on you computer, one for the raw data cache and one to save the results in. Then provide the paths to these folder to nem-data in the text entry boxes provided.
 * Now you should be ready to run the query, click the 'Run queries' button. Any time you run a query that requires new data to be downloaded it may take some time while nem-data creates and formats the local data cache.
