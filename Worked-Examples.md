@@ -1,7 +1,7 @@
 ## Getting Started: Generators and Scheduled Loads
 A great place to start exploring the AEMO data sets is the list of Generators and Scheduled Loads, this data is from AEMO's list of [registrations](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists). Access it through nem-data by following the steps below.
 * Follow this [link](https://github.com/CEEM-UNSW/nem-data/releases) and download the latest release of the graphical user interface as an executable file.
-* Download the session file for this example [here]()
+* Download the session file for this example [here](https://github.com/nick-gorman/wiki_images/raw/master/example_zero.pkl)
 
 ## Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
