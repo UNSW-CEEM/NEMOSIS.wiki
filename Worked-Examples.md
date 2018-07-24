@@ -1,5 +1,5 @@
-## Getting Started: Master Registration List
-A great place to start exploring the AEMO data sets is the Master Registration List, this the name
+## Getting Started: Generators and Scheduled Loads
+A great place to start exploring the AEMO data sets is the list of Generators and Scheduled Loads, this data from AEMO's list of ![Registrations and Exemptions](https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Participant-information/Current-participants/Current-registration-and-exemption-lists)
 
 ## Filtered Query of Dispatch Targets
 This example out lines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm).
