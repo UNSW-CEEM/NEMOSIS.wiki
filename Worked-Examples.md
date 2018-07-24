@@ -5,6 +5,7 @@ A great place to start exploring the AEMO data sets is the list of Generators an
 * Open the nem-data.exe file, windows will not recognise this file so you need to inform it that it is safe to run, click through any warnings
 * Click the load session button and then select the example_zero.pkl file you just downloaded
 * You will also need to create two new folders on you computer, one for the raw data cache and one to save the results in. Then provide the paths to these folder to nem-data in the text entry boxes provided.
+* Start and end times are not given for the Generators and Scheduled Loads table as this is a static table and its contents does not change with respect to time
 * Now you should be ready to run the query, click the 'Run queries' button. Any time you run a query that requires new data to be downloaded it may take some time while nem-data creates and formats the local data cache.
 
 Now the data should be ready for you to view. Explore the generator set and try using generator's DUIDs to filter other queries like those outlined below.
@@ -28,10 +29,9 @@ The query can be run using the 'Run queries' button. It can also be saved and lo
 ## SCADA Data for Solar Generators
 This example outlines how to query for scada data and generator fuel types, additionally it demonstrates how to merge data sets.
 * In the AEMO database generator information and unit scada data are stored separately, therefore in order create a data set of scada data for just solar generators we need to query two data sets.
-* First all the scada data is pulled unfiltered, then all the fuel type data is pulled from the Master Registration List but is filtered to just return 'Solar' generators.
+* First all the scada data is pulled unfiltered, then all the fuel type data is pulled from the Generators and Scheduled Loads table but is filtered to just return 'Solar' generators.
 * When an inner join is used to merge the data sets on the 'DUID' column all non solar generators are excluded from the result as they are not in the right hand table 
 * In this example query names not only provide file names for saving data, but are also referenced when merging data.
-* Start and end times are not given for the Master Registration List as this is a static tables and its contents does not change with respect to time
 
 The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
 
