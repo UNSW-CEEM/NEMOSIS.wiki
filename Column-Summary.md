@@ -8,6 +8,7 @@ These are columns taken directly from AEMO data sets, the names of these columns
 The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][refs]. This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs]. 
 
 ### Aggregation
+Denotes if a dispatch unit consists of a collection of smaller units. Possible values are 'Y' and 'N'.
 
 ### AVAILABILITY
 The maximum capacity that could have been supplied by a dispatch unit during a dispatch interval [(MMSDM Report)][refs]. Units in MW. Documentation on how this number is determined could not found, but it does appear to be a dynamic value e.g. wind and PV availability varies with respect to time.  
