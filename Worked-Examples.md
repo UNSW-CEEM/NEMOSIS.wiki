@@ -45,8 +45,8 @@ nem-data is also equipped to host algorithms for producing custom data tables th
 Here we are going to pull the 4 s data for Hallett 2 Wind Farm from the same time period we looked at previously, its good to choose this time period because we can be confident that the wind farm is on and therefore that the matching algorithm. This is because the algorithim works by comparing MMS Scada data to the FCAS 4 s data. 
 
 * First create the query for the FCAS_4s_SCADA_MAP, filter this with the MARKETNAME (DUID) 'HALLWF2' and the start and end time shown below, here we contract the time window significantly as the matching algorithm has memory requirements quadratically proportional to the time window. Also we won't select the 'ERROR' column as this is mostly for monitoring the accuracy of the matches.
-* Then create query to pull the raw FCAS_4s_DATA table, the memory requirements for just pulling the data are lower, so we can broaden the time window here.  
-* Lastly using a inner join of the two previous data set to leave us just with the 4 s data for Hallett 2 Wind Farm.
+* Then create the query to pull the raw FCAS_4s_DATA table, the memory requirements for just pulling the data are lower, so we can broaden the time window here.  
+* Lastly use an inner join of the two previous datasets to leave us just with the 4 s data for Hallett 2 Wind Farm.
 
 The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
 
