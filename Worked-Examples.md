@@ -13,7 +13,7 @@ Now the data should be ready for you to view. Explore the generator set and try 
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/gen%20list%20query.JPG)
 
 ## Filtered Query of Dispatch Targets
-This example outlines how to construct a query for dispatch targets of a single dispatch unit (Capital Wind Farm). The steps below describes how to create your own query from scratch.
+This example outlines how to construct a query for dispatch targets of a single dispatch unit (Hallett 2 Wind Farm). The steps below describes how to create your own query from scratch.
 * The query is given a name, this will be used when nem-data saves the results as a csv
 * A start and end time are given
 * The DISPATCH_LOAD table is selected as this contains the dispatch targets data
@@ -38,7 +38,12 @@ The query can be run using the 'Run queries' button. It can also be saved and lo
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
 
 ## Custom tables | 4 second Data | Crashing the Query
-nem-data is also equipped to host algorithms for producing custom data tables that synthesise publicly available AEMO data into something new and interesting. One example of this is the table FCAS_4s_SCADA_MAP. AEMO records 4 s load, generation and interconnector data for the purposes of the FCAS Causer Pays calculations. However the names in this data are from Energy Management System (EMS) while most over tables use names from the Market Management System (MMS), AEMO does not provide publicly available mapping between these names. This is the job of the FCAS_4s_SCADA_MAP table, linking 4 s generation data and with other data like generator fuel types, this opens interesting possibility when unpicking 'sticky' ideas like generator 'reliability'. HOWEVER! 4 s data for all generators in the NEM is extremely memory intensive, this is where nem-data does not hold your hand, ask for too much data and it will happily crash query with a memory and not return any data. 
+### Preamble
+nem-data is also equipped to host algorithms for producing custom data tables that synthesise publicly available AEMO data into something new and interesting. One example of this is the table FCAS_4s_SCADA_MAP. AEMO records 4 s load, generation and interconnector data for the purposes of the FCAS Causer Pays calculations. However the names in this data are from the Energy Management System (EMS) while most over tables use names from the Market Management System (MMS), AEMO does not provide publicly available mapping between these names. This is the job of the FCAS_4s_SCADA_MAP table, linking 4 s generation data and with other data like generator fuel types, this opens interesting possibility when unpicking 'sticky' ideas like generator 'reliability'. HOWEVER! 4 s data for all generators in the NEM is extremely memory intensive, this is where nem-data does not hold your hand, ask for too much data and it will happily crash your query with a memory error and not return any data. This particularly applies to the algorithm that creates the FCAS_4s_SCADA_MAP table.
+
+### Example: 4 s Data for Hallett 2 Wind Farm
+Here we are going to pull the 4 s data for Hallett 2 Wind Farm over the same time period we looked at previously, its good to choose this time period because we can be confident that the wind farm is on and therefore that matching algorithm between EMS names and MMS names will work. This is because the algorithim works by comparing MMS Scada data to the FCAS 4 s data. The example works as follows:
+* First run the query
 
 
 
