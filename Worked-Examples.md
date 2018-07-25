@@ -48,9 +48,9 @@ Here we are going to pull the 4 s data for Hallett 2 Wind Farm from the same tim
 * Then create the query to pull the raw FCAS_4s_DATA table, the memory requirements for just pulling the data are lower, so we can broaden the time window here.  
 * Lastly use an inner join of the two previous datasets to leave us just with the 4 s data for Hallett 2 Wind Farm.
 
-The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
+The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_three.pkl).
 
-![Example query](https://github.com/nick-gorman/wiki_images/blob/master/two%20queries%20and%20merge.JPG)
+![Example query](https://github.com/nick-gorman/wiki_images/blob/master/fcas%204%20s%20data.JPG)
 
 
 
