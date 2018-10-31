@@ -128,7 +128,7 @@ The weighting factor for generic constraint penalties [(MMSDM Report)][refs]. Ge
 The energy dispatch point at which the upper slop of the FCAS trapezium begins to curtail the maximum dispatch of the corresponding FCAS service. Units in MW.
 
 ### INITIALMW
-The actual output (or consumption for loads) of a dispatch unit at the beginning of a 5 min dispatch interval. 
+The actual output (or consumption for loads) of a dispatch unit at the beginning of a 5 min dispatch interval. [(MMSDM Report)][refs]
 
 ### INITIALSUPPLY
 The total output from scheduled and semi-scheduled generators and imports (probably including exports as a negative) at the start of a 5 min dispatch interval [(MMSDM Report)][refs].
@@ -299,7 +299,7 @@ The price at the regional reference node for the ENERGY service. Units in $ per 
 The dispatch run number, should always be 1 in tables provided by nem-data [(MMSDM Report)][refs].
 
 ### SCADAVALUE
-The actual MW output (or consumption) for the dispatch unit at the time given [(MMSDM Report)][refs].
+"Instantaneous MW reading from SCADA at the start of the Dispatch interval" [(MMSDM Report)][refs].
 
 ### SCHEDULE_TYPE
 The schedule type, possible values are 'SCHEDULED', 'NON-SCHEDULED' or 'SEMI-SCHEDULED' [(MMSDM Report)][refs].
