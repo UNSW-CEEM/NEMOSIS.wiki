@@ -27,10 +27,10 @@ The query can be run using the 'Run queries' button. It can also be saved and lo
 ![Example query](https://github.com/nick-gorman/wiki_images/blob/master/single%20query.JPG)
 
 ## SCADA Data for Solar Generators
-This example outlines how to query for scada data and generator fuel types. Additionally, it demonstrates how to merge data sets.
-* In the AEMO database generator information and unit scada data are stored separately, therefore in order create a data set of scada data for just solar generators we need to query two data sets
-* First all the scada data is pulled unfiltered, then all the fuel type data is pulled from the Generators and Scheduled Loads table but is filtered to just return 'Solar' generators
-* When an inner join is used to merge the data sets on the 'DUID' column all non solar generators are excluded from the result as they are not in the right hand table
+This example outlines how to query for SCADA data and generator fuel types. Additionally, it demonstrates how to merge datasets.
+* In the AEMO database generator information and unit SCADA data are stored separately, therefore in order create a dataset of SCADA data for just solar generators we need to query two datasets
+* First all the SCADA data is pulled unfiltered, then all the fuel type data is pulled from the Generators and Scheduled Loads table but is filtered to just return 'Solar' generators
+* When an inner join is used to merge the datasets on the 'DUID' column all non solar generators are excluded from the result as they are not in the right hand table
 * In this example, query names not only provide file names for saving data, but are also referenced when merging data.
 
 The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_two.pkl).
