@@ -5,7 +5,10 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
-The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][refs]. This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs]. 
+The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][refs]. This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
+
+### AGCCAPABILITY
+"AGC Capability flag" [(MMSDM Report)][refs].
 
 ### Aggregation
 Denotes if a dispatch unit consists of a collection of smaller units. Possible values are 'Y' and 'N'.
@@ -196,6 +199,9 @@ The price at the regional reference node for the LOWERREG FCAS service. Units in
 ### MAXAVAIL
 The cap on the dispatch a service dispatch units submit with their capacity bids, this over rides the total capacity of the bids provided. Units in MW.
 
+### MAXCAPACITY
+"Maximum Capacity as used for bid validation" [(MMSDM Report)][refs].
+
 ### MAX_RAMP_RATE_DOWN
 "Maximum ramp up rate for Unit (Mw/min)- from DUDetail table" [(MMSDM Report)][refs].
 
@@ -219,6 +225,9 @@ Appears to have originally contained the names of market or network objects that
 
 ### NETINTERCHANGE
 The sum of imports and exports for a region including losses, i.e. in a two region system with power flowing between the regions the sum of the NETINTERCHANGE for the two regions would equal the losses due to power flow on the interconnetor. Interestingly when a total loss value for the NEM is derived by summing all NETINTERCHANGE values the result is different from summing the LOSSES from the 'DISPATCHINTERCONNECTOR' table. Although it is not explicitly stated this may be due to the fact that NETINTERCHANGE is derived by averaging flows across and interval and LOSSES is derived from the dispatch targets for the end of the interval. Units in MW. [(MMSDM Report)][refs]
+
+### NORMALLYONFLAG
+"For a dispatchable load indicates that the load is normally on or off" [(MMSDM Report)][refs].
 
 ### OFFERDATE
 The date time a bid was submitted.
@@ -288,6 +297,9 @@ The column that provides dispatch unit's region id's in the Master Registration 
 
 ### REGIONID
 The unique identifier for regions in the NEM. For current records the possible values are 'QLD1', 'NSW1', 'VIC1', 'SA1' and 'TAS1'.
+
+### REGISTEREDCAPACITY
+"Registered capacity for normal operations" [(MMSDM Report)][refs].
 
 ### RHS
 The right hand side value for generic constraints. Note the value may differ from 'GENCONDATA' to 'DISPATCHCONSTRAINT' as some constraints have their RHS value adjusted in each interval e.g. FCAS constraints that depend on load relief [(Constraint Formulation Guidelines)][refs].
