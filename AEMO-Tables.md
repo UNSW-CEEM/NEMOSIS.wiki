@@ -1,7 +1,6 @@
 # Introduction
 This page summarise the different tables available through the NEMOSIS tool. It gives both information on the contents of the tables, where the raw data can be found online and how you should expect the tables to behave when filtered by NEMOSIS. The behaviour described here should be taken as the idealised behaviour, or how NEMOSIS is intended to behave, if you observe something different congratulations! This is your opportunity to contribute, raise an issue and help make NEMOSIS better.
 
-# AEMO Tables
 ## Dynamic Tables
 Most tables available through NEMOSIS are dynamic tables, this means they are tables that when queried will return different results depending on the start and end time provided i.e the contents of the tables change with respect to time.
 
