@@ -40,11 +40,13 @@ The query can be run using the 'Run queries' button. It can also be saved and lo
 ## Custom tables | 4 second Data | Crashing the Query
 NEMOSIS is also equipped to host algorithms for producing custom data tables that synthesise publicly available AEMO data into something new and interesting. One example of this is the table FCAS_4s_SCADA_MAP. AEMO records 4 second load, generation and interconnector data for the purposes of the FCAS Causer Pays calculations. However, the names in this dataset are from the Energy Management System (EMS) while most other tables use names from the Market Management System (MMS). AEMO does not provide publicly available mapping between these names. This is the job of the FCAS_4s_SCADA_MAP table, linking 4 s generation data with other data like generator fuel types. This opens interesting possibilities when unpicking 'sticky' ideas like generator 'reliability'. However, 4 s data for all generators in the NEM is extremely memory intensive! If you ask for too much data it will happily crash your query with a memory error and not return any data. This particularly applies to the algorithm that creates the FCAS_4s_SCADA_MAP table.
 
+Note the algorithm behind the mapping table is still under development. 
+
 ### Example: 4 s Data for Hallett 2 Wind Farm
-Here we are going to pull the 4 s data for Hallett 2 Wind Farm from the same time period we looked at previously, its good to choose this time period because we can be confident that the wind farm is on, and therefore that the matching algorithm will work. This is because the algorithm works by comparing MMS Scada data to the FCAS 4 s data. 
+Here we are going to pull the 4 s data for Hallett 2 Wind Farm from the same time period we looked at previously, its good to choose this time period because we can be confident that the wind farm is on, and therefore that the matching algorithm will work. This is because the algorithm works by comparing MMS SCADA data to the FCAS 4 s SCADA. 
 
 * First create the query for the FCAS_4s_SCADA_MAP, filter this with the MARKETNAME (DUID) 'HALLWF2' and the start and end time shown below, here we contract the time window significantly as the matching algorithm has higher memory requirements then just pulling the 4 s data. Also we won't select the 'ERROR' column as this is mostly for monitoring the accuracy of the matches
-* Then create the query to pull the raw FCAS_4s_DATA table, the memory requirements for just pulling the data are lower, so we can broaden the time window here 
+* Then create the query to pull the raw FCAS_4_SECOND table, the memory requirements for just pulling the data are lower, so we can broaden the time window here 
 * Lastly use an inner join of the two previous datasets to leave us just with the 4 s data for Hallett 2 Wind Farm.
 
 The query can be run using the 'Run queries' button. It can also be saved and loaded using the buttons at the top of the window. The file to load this session can be found [here](https://github.com/nick-gorman/wiki_images/raw/master/example_three.pkl).
