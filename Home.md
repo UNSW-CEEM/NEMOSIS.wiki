@@ -9,7 +9,7 @@ When a query is made using NEMOSIS the relevant data files are automatically dow
 
 ## The Graphical User Interface
 ### Setting up
-After downloading the graphical user interface the first thing to do is create two new folders one for NEMOSIS to build the data cache in and one where you would like the outputs from NEMOSIS saved. When you open the interface provide the paths of these folders in the space provided, see worked examples.
+After downloading the graphical user interface the first thing to do is create two new folders one for NEMOSIS to build the data cache in and one where you would like the outputs from NEMOSIS saved. When you open the interface provide the paths of these folders in the relevant fields, see worked examples.
 ### Making a query
 Making a query is simple: 
 1. Name the query
