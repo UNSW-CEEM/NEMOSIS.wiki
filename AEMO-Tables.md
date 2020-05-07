@@ -49,7 +49,7 @@ This table reports the price of various market services by 5 min interval and by
 
 Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [REGIONID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#regionid), [INTERVENTION](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#intervention), [RRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#rrp), [RAISE6SECRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise6secrrp), [RAISE60SECRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise60secrrp), [RAISE5MINRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raise5minrrp), [RAISEREGRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#raiseregrrp), [LOWER6SECRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lower6secrrp), [LOWER60SECRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lower60secrrp), [LOWERREGRRP](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#lowerregrrp), [PRICE_STATUS](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#price_status).
 
-##### Price Trading (DISPATCHPRICE)
+##### Price Trading (TRADINGPRICE)
 This table provides a summary of the region dispatch results (as reported in DISPATCHPRICE), aggregated to the 30 min trading interval level by averaging.
 
 Columns: As per the table DISPATCHPRICE
