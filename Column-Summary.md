@@ -327,7 +327,9 @@ Flag for semi-scheduled unit for if there capacity is capped by their dispatch t
 Phrasing with "Cleared" suggests this refers to the target MW output rather than the actual.
 
 ### SETTLEMENTDATE
-The date time to which a record applies, this can refer to a day, a half hour period or a 5 min period. 
+The date time to which a record applies, this can refer to a day, a half hour period or a 5 min period.
+This is the date time at the end of the period. All times are market time (AEST). [(Guide to Mis-Pricing Information)][refs]
+
 
 ### Station Name
 The name of the station to which a dispatch unit belongs.
@@ -415,5 +417,6 @@ http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-
 http://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Congestion-Information/2016/Constraint_Formulation_Guidelines_v10_1.pdf
 #### ANCILLARY SERVICES MARKET CAUSER PAYS DATA
 https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data
-
+#### Guide to Mis-Pricing Information
+https://www.aemo.com.au/-/media/Files/Stakeholder_Consultation/Consultations/NEM-Consultations/2019/Dispatch/Guide-to-Mis-Pricing-Information.pdf
 
