@@ -143,7 +143,7 @@ The unique identifier for an interconnector in the NEM [(MMSDM Report)][refs].
 The 5 min dispatch interval that a capacity bid will apply to [(MMSDM Report)][refs]. It is unclear why this column name is used instead of 'SETTELMENTDATE' which is used to record the dispatch interval in most other tables.
 
 ### INTERVENTION
-Flags if there was manual market intervention by AEMO in this dispatch interval. A value of 1 is used for intervention records and 0 for non-intervention records [(MMSDM Report)][refs]. 
+For dispatch intervals where an intervention occurred there will be a record with the INTERVENTION column equal to 1, and a record with INTERVENTION equal to 0. The '1' record refers to the dispatch run used to determine the physical dispatch targets for units and the '0' record refers to the dispatch run used to determine pricing.
 
 ### LASTCHANGED
 The date time when this record was last changed [(MMSDM Report)][refs].
