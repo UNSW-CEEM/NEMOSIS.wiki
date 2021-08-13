@@ -410,7 +410,7 @@ Columns used in custom data sets available as tables in nem-data.
 #### FCAS Model in NEMDE:
 https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Dispatch/Policy_and_Process/2017/FCAS-Model-in-NEMDE.pdf
 #### Fast Start Inflexibility Profile – Process Description: 
-https://aemo.com.au/Datasource/Archives/Archive1081
+https://aemo.com.au/-/media/files/electricity/nem/security_and_reliability/dispatch/policy_and_process/fast-start-unit-inflexibility-profile.pdf
 #### Guide to Ancillary Services in the National Electricity Market:
 http://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Security-and-reliability/Ancillary-services
 #### Constraint Formulation Guidelines:
