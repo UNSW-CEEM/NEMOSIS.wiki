@@ -1,20 +1,20 @@
 # Introduction
-This page summarise the different AEMO tables available using NEMOSIS. It provides information on the contents of the tables, where the raw data can be found online and how you should expect the tables to behave when filtered. The behaviour described here should be taken as the idealised behaviour, or how NEMOSIS is intended to behave, if you observe something different, congratulations! This is your opportunity to contribute, raise an issue and help make NEMOSIS better.
+This page summarise the different AEMO tables available using NEMOSIS. It provides information on the contents of the tables, where the raw data can be found online and how you should expect the tables to behave when filtered. The behaviour described here should be taken as the idealised behaviour, or how NEMOSIS is intended to behave. If you observe something different, congratulations! This is your opportunity to contribute, raise an issue and help make NEMOSIS better.
 
 ## Dynamic Tables
-Most tables available through NEMOSIS are dynamic tables, this means they are tables that when queried will return different results depending on the start and end time provided, i.e the contents of the tables change with respect to time.
+Most tables available through NEMOSIS are dynamic tables. This means they are tables that when queried will return different results depending on the start and end time provided, i.e the contents of the tables change with respect to time.
 
 ### Tables: Market Management System 
-Many of the dynamic tables are from AEMO's Market Management System (MMS) dataset. A full summary of these tables is available in this [AEMO's MMS Data Model Report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm). 
+Many of the dynamic tables are from AEMO's Market Management System (MMS) dataset. A full summary of these tables is available in [AEMO's MMS Data Model Report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm). 
 
 The summaries that follow are based partially on this document, but are also interpretive in nature as a precise definition of each table is not always provided. The names of the following sections aim to be descriptive, with the actual MMS name provided in parenthesis. Note: NEMOSIS uses the MMS name. 
 
-The data contained in each table is briefly summarised by referring to columns they contain. For more detail on each column see the column summary.
+The data contained in each table is briefly summarised by referring to columns they contain. For more detail on each column, see the column summary.
 
-Often the columns in these tables are a subset of the MMS table's columns. The full set can be accessed using lower level NEMOSIS functions. To view a list of the full set of columns search for the table name in the [MMS data model report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm).
+The columns in many of the tables that are obtained by NEMOSIS are a subset of all the columns available via the MMS dataset. The full set can be accessed using lower level NEMOSIS functions. To view a list of the full set of columns search for the table name in the [MMS data model report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm).
 
 #### Tables by Settlement Date
-The following tables all contain the column SETTLEMENTDATE in the context of these tables this column defines the particular 5 min dispatch interval or 30 min trading interval that a data record applies to, therefore when NEMOSIS queries these tables only records when the SETTLEMENDATE timestamp is between the start (exclusive) and end time (inclusive) will be returned. Some tables do contain this column but do not conform to this generalisation and details of exceptions are given on a per table basis.
+The following tables all contain the column SETTLEMENTDATE. In the context of these tables, this column defines the particular 5 min dispatch interval or 30 min trading interval (prior to 5-minute settlement) that a data record applies to. Therefore, when NEMOSIS queries these tables, only records when the SETTLEMENDATE timestamp is between the start (exclusive) and end time (inclusive) will be returned. Some tables do contain this column but do not conform to this generalisation and details of exceptions are given on a per table basis.
 
 ##### Generator and Load Dispatch (DISPATCHLOAD)
 This table reports the results of the central dispatch process by 5 min interval and by dispatch unit. 
