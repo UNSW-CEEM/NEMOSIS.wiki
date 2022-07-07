@@ -5,11 +5,13 @@ This page summarise the different AEMO tables available using NEMOSIS. It provid
 Most tables available through NEMOSIS are dynamic tables, this means they are tables that when queried will return different results depending on the start and end time provided, i.e the contents of the tables change with respect to time.
 
 ### Tables: Market Management System 
-Many of the dynamic tables are from AEMO's Market Management System (MMS) dataset, the full summary of these tables is available in this [pdf](http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf). The summary that follows is based partial on this document, but is also interpretive in nature as a precise definition of each table is not always provided. The names of the following sections aim to be descriptive, with the actual MMS name provided in parenthesis, note NEMOSIS uses the MMS name. 
+Many of the dynamic tables are from AEMO's Market Management System (MMS) dataset. A full summary of these tables is available in this [AEMO's MMS Data Model Report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm). 
 
-The data contained in each table is briefly summarised by referring to columns they contain, for more detail on each column see the column summary.
+The summaries that follow are based partially on this document, but are also interpretive in nature as a precise definition of each table is not always provided. The names of the following sections aim to be descriptive, with the actual MMS name provided in parenthesis. Note: NEMOSIS uses the MMS name. 
 
-Often the columns in these tables are a subset of the MMS table's columns, the full set can be accessed using lower level NEMOSIS functions, to view a list of the full set of columns search for the table name in the [MMS data model report](http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf).
+The data contained in each table is briefly summarised by referring to columns they contain. For more detail on each column see the column summary.
+
+Often the columns in these tables are a subset of the MMS table's columns. The full set can be accessed using lower level NEMOSIS functions. To view a list of the full set of columns search for the table name in the [MMS data model report](https://visualisations.aemo.com.au/aemo/di-help/Content/Data_Model/MMS_Data_Model.htm).
 
 #### Tables by Settlement Date
 The following tables all contain the column SETTLEMENTDATE in the context of these tables this column defines the particular 5 min dispatch interval or 30 min trading interval that a data record applies to, therefore when NEMOSIS queries these tables only records when the SETTLEMENDATE timestamp is between the start (exclusive) and end time (inclusive) will be returned. Some tables do contain this column but do not conform to this generalisation and details of exceptions are given on a per table basis.
