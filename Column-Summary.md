@@ -5,7 +5,7 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
-The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)][refs]. This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
+The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)](refs). This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
 
 ### AGCCAPABILITY
 "AGC Capability flag" [(MMSDM Report)][refs].
@@ -408,7 +408,8 @@ Columns used in custom data sets available as tables in nem-data.
 # References
 [refs]: https://github.com/nick-gorman/nem-data/wiki/Column-Summary#references
 
-#### MMSDM Report: http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf
+#### MMSDM Report: 
+http://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2018/MMSDM_2018_05/MMSDM_Historical_Data_SQLLoader/DOCUMENTATION/MMS%20Data%20Model/v4.27/MMS%20Data%20Model%20Report.pdf
 #### FCAS Model in NEMDE:
 https://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Dispatch/Policy_and_Process/2017/FCAS-Model-in-NEMDE.pdf
 #### Fast Start Inflexibility Profile – Process Description: 
@@ -422,3 +423,4 @@ https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancilla
 #### Guide to Mis-Pricing Information
 https://www.aemo.com.au/-/media/Files/Stakeholder_Consultation/Consultations/NEM-Consultations/2019/Dispatch/Guide-to-Mis-Pricing-Information.pdf
 #### Demand Terms in EMMS Data Model
+https://aemo.com.au/-/media/files/electricity/nem/security_and_reliability/dispatch/policy_and_process/demand-terms-in-emms-data-model.pdf
