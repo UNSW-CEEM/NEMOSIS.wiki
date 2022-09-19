@@ -5,7 +5,7 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
-The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)](refs). This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
+The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)](References). This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
 
 ### AGCCAPABILITY
 "AGC Capability flag" [(MMSDM Report)][refs].
