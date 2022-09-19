@@ -53,7 +53,9 @@ The RHS value of a constraint.
 Total of target scheduled generation (think this includes semi-scheduled), imports (think this includes exports as a negative) and non-scheduled generation [(MMSDM Report)][refs].
 
 ### DEMANDFORECAST
-"5 min forecast adjust" [(MMSDM Report)][refs]. Unclear what this means.
+"5 min forecast adjust" [(MMSDM Report)][refs]. 
+From [(Demand Terms in EMMS Data Model)][refs]:
+>The Demand Forecast is a 5-minute demand adjustment (Offset) that attempts to relate the demand at the beginning of a dispatch interval (Initial Supply) to the demand at the end (Cleared Supply) of the trading interval. From 1 October 2021 the National Electricity Amendment (Five Minute Settlement) Rule 2017 No.15, in conjunction with the National Electricity Amendment (Delayed implementation of five minute and global settlement) Rule 2020 No.10, changes the definition of a dispatch interval to a trading interval, but it will still be five minutes long
 
 ### DESCRIPTION
 "Details of the plant that is not in service" [(MMSDM Report)][refs].
@@ -419,4 +421,4 @@ http://www.aemo.com.au/-/media/Files/Electricity/NEM/Security_and_Reliability/Co
 https://www.aemo.com.au/Electricity/National-Electricity-Market-NEM/Data/Ancillary-Services/Ancillary-Services-Market-Causer-Pays-Data
 #### Guide to Mis-Pricing Information
 https://www.aemo.com.au/-/media/Files/Stakeholder_Consultation/Consultations/NEM-Consultations/2019/Dispatch/Guide-to-Mis-Pricing-Information.pdf
-
+#### Demand Terms in EMMS Data Model
