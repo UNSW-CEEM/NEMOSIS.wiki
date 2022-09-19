@@ -5,22 +5,22 @@ The aim of this page is to document each column that nem-data reports with a des
 These are columns taken directly from AEMO data sets, the names of these columns should not be reused for custom data columns unless their meaning is precisely preserved.
 
 ### AGCSTATUS
-The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)](#references). This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)][refs].
+The status of a dispatch unit's automatic governor control, a value of 1 is on, 0 is off, however the column may also contain blank values and this implies off or unavailable for this unit [(MMSDM Report)](#references). This variable impacts dispatch by determining who is eligible to participate in the regulation markets [(FCAS Model in NEMDE)](#references).
 
 ### AGCCAPABILITY
-"AGC Capability flag" [(MMSDM Report)][#refs].
+"AGC Capability flag" [(MMSDM Report)](#references).
 
 ### Aggregation
 Denotes if a dispatch unit consists of a collection of smaller units. Possible values are 'Y' and 'N'.
 
 ### AVAILABILITY
-The maximum capacity that could have been supplied by a dispatch unit during a dispatch interval [(MMSDM Report)][refs]. Units in MW. Documentation on how this number is determined could not found, but it does appear to be a dynamic value e.g. wind and PV availability varies with respect to time.  
+The maximum capacity that could have been supplied by a dispatch unit during a dispatch interval [(MMSDM Report)](#references). Units in MW. Documentation on how this number is determined could not found, but it does appear to be a dynamic value e.g. wind and PV availability varies with respect to time.  
 
 ### AVAILABLEGENERATION
-The total energy generation bid as available [(MMSDM Report)][refs]. Units in MW.
+The total energy generation bid as available [(MMSDM Report)](#references). Units in MW.
 
 ### AVAILABLELOAD
-The total energy load bid as available [(MMSDM Report)][refs]. Units in MW.
+The total energy load bid as available [(MMSDM Report)](#references). Units in MW.
 
 ### BANDAVAIL1 to BANDAVAIL10
 The capacity bids for the price quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in MW.
@@ -35,7 +35,7 @@ The category of a dispatch unit denotes whether a dispatch unit is a market of n
 The classification of a generator denotes schedule type, possible values are 'Scheduled', 'Non-Scheduled' or 'Semi-Scheduled.
 
 ### CLEAREDSUPPLY
-The total target generation (scheduled and semi-scheduled) and imports (probably with exports included as a negative) for a region at the end of a dispatch interval [(MMSDM Report)][refs].
+The total target generation (scheduled and semi-scheduled) and imports (probably with exports included as a negative) for a region at the end of a dispatch interval [(MMSDM Report)](#references).
 
 ### CONNECTIONPOINTID
 Unique identifier for applying constraint factors, each connection point maps to a dispatch unit, it is unclear if this is a one to one mapping or a one to many mapping. The mapping is set out in the 'DUDETAILSUMMARY' table.
@@ -44,13 +44,13 @@ Unique identifier for applying constraint factors, each connection point maps to
 The unique constraint identifiers, this name only applies to the 'DISPATCHCONSTRAINT' table, in other tables the same values are given the name 'GENCONID', it is unclear why this difference exists. 
 
 ### CONSTRAINTTYPE
-The inequality type of the constraint. Possible values: '=', '>=', '<=' [(MMSDM Report)][refs].
+The inequality type of the constraint. Possible values: '=', '>=', '<=' [(MMSDM Report)](#references).
 
 ### CONSTRAINTVALUE
 The RHS value of a constraint. 
 
 ### DEMAND_AND_NONSCHEDGEN
-Total of target scheduled generation (think this includes semi-scheduled), imports (think this includes exports as a negative) and non-scheduled generation [(MMSDM Report)][refs].
+Total of target scheduled generation (think this includes semi-scheduled), imports (think this includes exports as a negative) and non-scheduled generation [(MMSDM Report)](#references).
 
 ### DEMANDFORECAST
 "5 min forecast adjust" [(MMSDM Report)][refs]. 
