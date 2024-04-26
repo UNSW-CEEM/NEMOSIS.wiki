@@ -76,7 +76,7 @@ This table set out the price bids used in the central dispatch process. The reco
 
 Columns: [SETTLEMENTDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#settlementdate), [DUID](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#duid), [BIDTYPE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#bidtype), [OFFERDATE](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#offerdate), [VERSIONNO](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#versionno), [PRICEBAND1, PRICEBAND2, PRICEBAND3,  PRICEBAND4,  PRICEBAND5,  PRICEBAND6,  PRICEBAND7,  PRICEBAND8, PRICEBAND9,  PRICEBAND10](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#priceband1-to-priceband10), [T1](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#t1), [T2](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#t2), [T3](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#t3), [T4](https://github.com/nick-gorman/nem-data/wiki/Column-Summary#t4)
 
-##### Tables by Effective Date
+#### Tables by Effective Date
 The filtering by date for these tables occurs on the EFFECTIVEDATE column. The most recent effective dates applicable are returned, including multiple versions if they exist. For longer query windows (i.e greater time between start and end time) multiple effective dates for the same record maybe returned, as different records will apply to different times within the window.
  
 ##### Regional Constraints (SPDREGIONCONSTRAINT)
