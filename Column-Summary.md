@@ -140,6 +140,7 @@ The total output from scheduled and semi-scheduled generators and imports (proba
 
 ### INTERCONNECTORID
 The unique identifier for an interconnector in the NEM [(MMSDM Report)][refs].
+The values are defined in the INTERCONNECTOR table.
 
 ### INTERVAL_DATETIME
 The 5 min dispatch interval that a capacity bid will apply to [(MMSDM Report)][refs]. It is unclear why this column name is used instead of 'SETTELMENTDATE' which is used to record the dispatch interval in most other tables.
