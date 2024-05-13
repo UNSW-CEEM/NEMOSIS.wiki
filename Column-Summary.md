@@ -327,7 +327,6 @@ Flag for semi-scheduled unit for if there capacity is capped by their dispatch t
 
 ### SEMISCHEDULE_COMPLIANCEMW
 "Regional aggregated Semi-Schedule generator Cleared MW where SemiDispatch cap is enforced" [(MMSDM Report)][refs].
-Phrasing with "Cleared" suggests this refers to the target MW output rather than the actual.
 
 ### SETTLEMENTDATE
 The date time to which a record applies, this can refer to a day, a half hour period or a 5 min period.
