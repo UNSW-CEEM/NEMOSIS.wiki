@@ -116,6 +116,8 @@ The constraint matrix coefficient used for the given variable in the given const
 ### Fuel Source - Descriptor
 More detailed of the two fuel source columns, i.e. narrower categories. 
 
+Null values (`''`, `'-'`) are for pumped hydro and batteries (and Basslink).
+
 ### Fuel Source - Primary
 Less detailed of the two fuel source columns, i.e. broader categories.
 
