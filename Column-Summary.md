@@ -224,6 +224,8 @@ The cap on the dispatch a service dispatch units submit with their capacity bids
 ### MWLOSSES
 "Calculated MW Losses" [(MMSDM Report)][refs]
 
+Note that there are records with all 4 pairings of negative/positive `MWLOSSES` and negative/positive `MWFLOW`.
+
 ### MTPASA
 Flags if constraints are enabled for MTPASA runs of NEMDE, values of 1 for enabled and 0 for not enabled. [(MMSDM Report)][refs]
 
