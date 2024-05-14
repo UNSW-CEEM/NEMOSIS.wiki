@@ -64,7 +64,9 @@ From [(Demand Terms in EMMS Data Model)][refs]:
 Used as a flag to indicate if a constraint is used for dispatch runs of NEMDE, 0 if not used, 1 if used [(MMSDM Report)][refs]. 
 
 ### Dispatch Type
-Denotes if a dispatch unit is generator or load. Possible values: 'Generator' or 'Load'.
+Denotes if a dispatch unit is generator or load. Possible values: 'Generator', 'Load'.
+
+(Note that the Basslink HVDC link from TAS1 to VIC1 is listed by AEMO in `Generators and Scheduled Loads` as a "Generator". The other interconnectors are not listed.)
 
 ### DISPATCHTYPE
 Same as above, except this name applies inside the MMS [(MMSDM Report)][refs]. Possible values are 'GENERATOR' and 'LOAD'.
