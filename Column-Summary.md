@@ -255,6 +255,7 @@ Flags if constraints are enabled for PREDISPATCH runs of NEMDE, values of 1 for 
 
 ### PRICEBAND1 to PRICEBAND10
 The price bids for the capacity quantity pairs bid into the market, these can apply to either the energy market or any of the 8 FCAS markets. Units in $ per MW per h.
+These are loss factor adjusted.
 
 ### RAISE5MIN
 The volume of the RAISE5MIN FCAS service a dispatch unit is enabled for in a 5 min dispatch interval. Units in MW.
