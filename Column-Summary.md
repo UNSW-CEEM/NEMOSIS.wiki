@@ -294,10 +294,10 @@ The volume of the RAISEREG FCAS service enabled in a region for a 5 min dispatch
 The price at the regional reference node for the RAISEREG FCAS service. Units in $ per MW per h. Actual price seen by dispatch units after any adjustments [(MMSDM Report)][refs].
 
 ### RAMPDOWNRATE
-The rate a which a dispatch unit can lower its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table. [(MMSDM Report)][refs]. Units in MW per h.
+The rate a which a dispatch unit can lower its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table. [(MMSDM Report)][refs]. Units in MW per h for bids, but MW/minute for tables like `DISPATCHLOAD`.
 
 ### RAMPUPRATE
-The rate a which a dispatch unit can increase its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table [(MMSDM Report)][refs]. Units in MW per h.
+The rate a which a dispatch unit can increase its power output. This can either be a value submitted as part of a bid or refer to a telemetered value, the lower of the two values is used in dispatch and these are given in the 'DISPATCHLOAD' table [(MMSDM Report)][refs]. Units in MW per h for bids, but MW/minute for tables like `DISPATCHLOAD`.
 
 ### REASON
 "The contingency or reason for the constraint" [(MMSDM Report)][refs].
